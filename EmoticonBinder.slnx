@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/EmoticonBinder.App/EmoticonBinder.App.csproj" />
+    <Project Path="src/EmoticonBinder.Core/EmoticonBinder.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/EmoticonBinder.Core.Tests/EmoticonBinder.Core.Tests.csproj" />
+  </Folder>
+</Solution>
