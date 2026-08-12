@@ -1,7 +1,12 @@
 # .NET
 bin/
 obj/
+publish/
 *.user
+
+# Packaging build output
+packaging/publish/
+packaging/output/
 
 # Visual Studio / Rider / VS Code
 .vs/

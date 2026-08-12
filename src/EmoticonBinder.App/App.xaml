@@ -4,7 +4,8 @@
              xmlns:tb="clr-namespace:Hardcodet.Wpf.TaskbarNotification;assembly=Hardcodet.NotifyIcon.Wpf"
              ShutdownMode="OnExplicitShutdown">
     <Application.Resources>
-        <!-- Icon is assigned in code-behind (App.OnStartup) since no .ico asset is checked in yet. -->
+        <!-- Icon (Resources/tray.ico) is assigned in code-behind (App.SetupTrayIcon) since
+             TaskbarIcon.Icon needs a System.Drawing.Icon, not a XAML-bindable ImageSource. -->
         <tb:TaskbarIcon x:Key="TrayIcon" ToolTipText="EmoticonBinder" />
     </Application.Resources>
 </Application>

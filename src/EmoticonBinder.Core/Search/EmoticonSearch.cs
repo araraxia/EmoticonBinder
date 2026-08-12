@@ -34,4 +34,17 @@ public static class EmoticonSearch
             .Distinct(StringComparer.OrdinalIgnoreCase)
             .OrderBy(t => t, StringComparer.OrdinalIgnoreCase)
             .ToList();
+
+    /// <summary>
+    /// Orders results for picker display. With no active filter, favorites are
+    /// pinned to the top (each group still respecting SortOrder); once a
+    /// search/tag filter narrows the results, favorite status stops affecting
+    /// order and results are shown purely by SortOrder.
+    /// </summary>
+    public static IEnumerable<Emoticon> OrderForPicker(IEnumerable<Emoticon> source, bool anyFilterActive)
+    {
+        return anyFilterActive
+            ? source.OrderBy(e => e.SortOrder)
+            : source.OrderByDescending(e => e.IsFavorite).ThenBy(e => e.SortOrder);
+    }
 }

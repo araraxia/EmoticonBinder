@@ -4,10 +4,12 @@ using EmoticonBinder.Core.Models;
 namespace EmoticonBinder.Core.Storage;
 
 /// <summary>
-/// Keeps the full emoticon set in memory and persists it as a single JSON
-/// file. Fine as long as the collection is small enough to fit in memory
-/// (the expected case for a personal emoticon set); a larger/shared data
-/// set would need a different backing store behind IEmoticonRepository.
+/// Reads and writes a single JSON file. Every operation reloads from disk
+/// first rather than trusting a long-held in-memory copy — the app is
+/// commonly edited externally (hand-editing the data file, a second process,
+/// etc.) while a long-running instance stays open, and a cached copy would
+/// silently clobber those changes the next time anything here saved. The
+/// file is small enough that re-reading on every call is not a real cost.
 /// </summary>
 public sealed class JsonEmoticonRepository : IEmoticonRepository
 {
@@ -15,20 +17,18 @@ public sealed class JsonEmoticonRepository : IEmoticonRepository
 
     private readonly string _filePath;
     private readonly object _lock = new();
-    private readonly List<Emoticon> _emoticons;
 
     public JsonEmoticonRepository(string dataDirectory)
     {
         Directory.CreateDirectory(dataDirectory);
         _filePath = Path.Combine(dataDirectory, "emoticons.json");
-        _emoticons = Load(_filePath);
     }
 
     public IReadOnlyList<Emoticon> GetAll()
     {
         lock (_lock)
         {
-            return _emoticons.OrderBy(e => e.SortOrder).ToList();
+            return Load().OrderBy(e => e.SortOrder).ToList();
         }
     }
 
@@ -36,7 +36,7 @@ public sealed class JsonEmoticonRepository : IEmoticonRepository
     {
         lock (_lock)
         {
-            return _emoticons.FirstOrDefault(e => e.Id == id);
+            return Load().FirstOrDefault(e => e.Id == id);
         }
     }
 
@@ -44,8 +44,9 @@ public sealed class JsonEmoticonRepository : IEmoticonRepository
     {
         lock (_lock)
         {
-            _emoticons.Add(emoticon);
-            Save();
+            var emoticons = Load();
+            emoticons.Add(emoticon);
+            Save(emoticons);
         }
     }
 
@@ -53,14 +54,15 @@ public sealed class JsonEmoticonRepository : IEmoticonRepository
     {
         lock (_lock)
         {
-            var index = _emoticons.FindIndex(e => e.Id == emoticon.Id);
+            var emoticons = Load();
+            var index = emoticons.FindIndex(e => e.Id == emoticon.Id);
             if (index < 0)
             {
                 throw new KeyNotFoundException($"No emoticon with id {emoticon.Id}.");
             }
 
-            _emoticons[index] = emoticon;
-            Save();
+            emoticons[index] = emoticon;
+            Save(emoticons);
         }
     }
 
@@ -68,25 +70,26 @@ public sealed class JsonEmoticonRepository : IEmoticonRepository
     {
         lock (_lock)
         {
-            _emoticons.RemoveAll(e => e.Id == id);
-            Save();
+            var emoticons = Load();
+            emoticons.RemoveAll(e => e.Id == id);
+            Save(emoticons);
         }
     }
 
-    private static List<Emoticon> Load(string filePath)
+    private List<Emoticon> Load()
     {
-        if (!File.Exists(filePath))
+        if (!File.Exists(_filePath))
         {
             return new List<Emoticon>();
         }
 
-        var json = File.ReadAllText(filePath);
+        var json = File.ReadAllText(_filePath);
         return JsonSerializer.Deserialize<List<Emoticon>>(json, SerializerOptions) ?? new List<Emoticon>();
     }
 
-    private void Save()
+    private void Save(List<Emoticon> emoticons)
     {
-        var json = JsonSerializer.Serialize(_emoticons, SerializerOptions);
+        var json = JsonSerializer.Serialize(emoticons, SerializerOptions);
         File.WriteAllText(_filePath, json);
     }
 }

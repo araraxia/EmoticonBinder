@@ -1,44 +1,5341 @@
 [
   {
     "Id": "8f14e45f-ceea-4d24-b8f5-3f3f9a3b0001",
-    "Text": "¯\\_(ツ)_/¯",
-    "Tags": ["shrug", "unicode"],
+    "Text": "\u00AF\\_(\u30C4)_/\u00AF",
+    "Tags": [
+      "shrug"
+    ],
     "IsFavorite": true,
     "SortOrder": 0
   },
   {
     "Id": "8f14e45f-ceea-4d24-b8f5-3f3f9a3b0002",
-    "Text": "( ͡° ͜˖ ͡°)",
-    "Tags": ["lenny", "unicode", "meme"],
-    "IsFavorite": false,
-    "SortOrder": 1
-  },
-  {
-    "Id": "8f14e45f-ceea-4d24-b8f5-3f3f9a3b0003",
-    "Text": "(╯°□°）╯︵ ┻━┻",
-    "Tags": ["table flip", "angry", "unicode"],
+    "Text": "( \u0361\u00B0 \u035C\u02D6 \u0361\u00B0)",
+    "Tags": [
+      "lenny",
+      "meme"
+    ],
     "IsFavorite": false,
     "SortOrder": 2
   },
   {
+    "Id": "8f14e45f-ceea-4d24-b8f5-3f3f9a3b0003",
+    "Text": "(\u256F\u00B0\u25A1\u00B0\uFF09\u256F\uFE35 \u253B\u2501\u253B",
+    "Tags": [
+      "table flip",
+      "angry"
+    ],
+    "IsFavorite": true,
+    "SortOrder": 1
+  },
+  {
     "Id": "8f14e45f-ceea-4d24-b8f5-3f3f9a3b0004",
-    "Text": "┬─┬ノ( º _ ºノ)",
-    "Tags": ["table flip", "put back", "unicode"],
+    "Text": "\u252C\u2500\u252C\u30CE( \u00BA _ \u00BA\u30CE)",
+    "Tags": [
+      "table flip",
+      "put back"
+    ],
     "IsFavorite": false,
     "SortOrder": 3
   },
   {
-    "Id": "8f14e45f-ceea-4d24-b8f5-3f3f9a3b0005",
-    "Text": ":)",
-    "Tags": ["smile", "ascii", "classic"],
-    "IsFavorite": true,
-    "SortOrder": 4
-  },
-  {
     "Id": "8f14e45f-ceea-4d24-b8f5-3f3f9a3b0006",
-    "Text": "(⊙_⊙)",
-    "Tags": ["surprised", "unicode"],
+    "Text": "(\u2299_\u2299)",
+    "Tags": [
+      "surprised",
+      "unicode"
+    ],
     "IsFavorite": false,
     "SortOrder": 5
+  },
+  {
+    "Id": "06828be4-0905-4a7e-bf5f-ad7f650073d4",
+    "Text": "(\u25D1\u203F\u25D0)",
+    "Tags": [
+      "smile"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 6
+  },
+  {
+    "Id": "4675b3c3-3d5d-4392-9886-750cceae2c84",
+    "Text": "\u0298\u203F\u0298",
+    "Tags": [
+      "innocent",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 7
+  },
+  {
+    "Id": "b11ad95d-aa11-4de9-8b26-42704c448c2d",
+    "Text": "\u0CA0_\u0CA0",
+    "Tags": [
+      "disapproval",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 8
+  },
+  {
+    "Id": "35e78bc6-45a4-47bc-9309-da26fe6d0d60",
+    "Text": "\u253B\u2501\u253B \uFE35\u30FD(\u0060\u0414\u00B4)\uFF89\uFE35 \u253B\u2501\u253B",
+    "Tags": [
+      "table flip",
+      "angry",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 9
+  },
+  {
+    "Id": "a64c735d-3341-46c1-bec7-05f64e43f8b4",
+    "Text": "\u10DA(\uFF40\u30FC\u00B4\u10DA)",
+    "Tags": [
+      "fight",
+      "angry",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 10
+  },
+  {
+    "Id": "18071273-c799-479a-bd7b-b9ac64a98609",
+    "Text": "\u0295\u2022\u1D25\u2022\u0294",
+    "Tags": [
+      "bear",
+      "cute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 11
+  },
+  {
+    "Id": "09591a3d-1f11-415c-b40a-81a21dc0f681",
+    "Text": "\u0295\u1D54\u1D25\u1D54\u0294",
+    "Tags": [
+      "bear",
+      "cute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 12
+  },
+  {
+    "Id": "bbd6f7e5-2555-4647-b229-0a3daa84bb28",
+    "Text": "\u0295 \u2022\u0060\u1D25\u2022\u00B4\u0294",
+    "Tags": [
+      "bear",
+      "annoyed",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 13
+  },
+  {
+    "Id": "21e16df9-1841-4bef-b07c-e22ffe31f3b7",
+    "Text": "(\uFF61\u25D5\u203F\u25D5\uFF61)",
+    "Tags": [
+      "cute",
+      "smile",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 14
+  },
+  {
+    "Id": "be5e97f2-d782-41d1-924e-e4787c2677c3",
+    "Text": "\uFF08\u3000\uFF9F\u0414\uFF9F\uFF09",
+    "Tags": [
+      "surprised",
+      "shocked",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 15
+  },
+  {
+    "Id": "8ad65699-469d-44ad-b209-0a76fd46319a",
+    "Text": "\u00AF\\(\u00B0_o)/\u00AF",
+    "Tags": [
+      "shrug",
+      "confused",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 16
+  },
+  {
+    "Id": "e3b0a098-a56f-4aa5-84fd-801871975c67",
+    "Text": "(\uFF40\uFF65\u03C9\uFF65\u00B4)",
+    "Tags": [
+      "smug",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 17
+  },
+  {
+    "Id": "ce06921c-e177-4016-bc4c-e5e5719cc719",
+    "Text": "(\u256C \u0CA0\u76CA\u0CA0)",
+    "Tags": [
+      "angry",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 18
+  },
+  {
+    "Id": "8254da53-f2ff-42fd-beb8-12ec8f8bafa9",
+    "Text": "\u10DA(\u0CA0\u76CA\u0CA0\u10DA)",
+    "Tags": [
+      "angry",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 19
+  },
+  {
+    "Id": "52bd2409-7d32-40fd-b571-eb215239e800",
+    "Text": "\u261C(\u2312\u25BD\u2312)\u261E",
+    "Tags": [
+      "excited",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 20
+  },
+  {
+    "Id": "5551a0c4-12d3-4811-8a6a-51b06b7bc617",
+    "Text": "\u03B5=\u03B5=\u03B5=\u250C(;*\u00B4\u0414\u0060)\uFF89",
+    "Tags": [
+      "running",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 21
+  },
+  {
+    "Id": "e82ea971-a61e-4e0d-b776-a804475818ae",
+    "Text": "\u30FD(\u00B4\u25BD\u0060)/",
+    "Tags": [
+      "happy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 22
+  },
+  {
+    "Id": "cda9fc42-2db3-4542-ade8-fa06b5b30ee6",
+    "Text": "\u30FD(\u00B4\u30FC\uFF40)\u30CE",
+    "Tags": [
+      "happy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 23
+  },
+  {
+    "Id": "704d723c-c96c-476d-a68c-8df8b9aa8567",
+    "Text": "\u1D52\u1D25\u1D52#",
+    "Tags": [
+      "cat",
+      "cute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 24
+  },
+  {
+    "Id": "8dd1b2ca-0c43-4ca8-b41b-796b4176bb37",
+    "Text": "V\u2022\u1D25\u2022V",
+    "Tags": [
+      "dog",
+      "cute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 25
+  },
+  {
+    "Id": "0bc60f92-2bb6-46f1-8df1-a5a5f08248c5",
+    "Text": "\u0E05^\u2022\uFECC\u2022^\u0E05",
+    "Tags": [
+      "cat",
+      "cute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 26
+  },
+  {
+    "Id": "5d710cbb-bd09-4e36-b9ef-a42b6881f87d",
+    "Text": "\u0CA0\u203F\u0CA0",
+    "Tags": [
+      "devious",
+      "smile",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 27
+  },
+  {
+    "Id": "dffff2aa-c55b-4b0b-80e1-b0067f938e1d",
+    "Text": "\u0CA5_\u0CA5",
+    "Tags": [
+      "crying",
+      "sad",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 28
+  },
+  {
+    "Id": "efcb459a-3199-41ed-941c-d13f3c733dcf",
+    "Text": "\u0CA5\u203F\u0CA5",
+    "Tags": [
+      "crying",
+      "happy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 29
+  },
+  {
+    "Id": "bf37c9ab-1c35-4fb0-b196-599b0a6a3a99",
+    "Text": "\u0CA5\uFE4F\u0CA5",
+    "Tags": [
+      "crying",
+      "sad",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 30
+  },
+  {
+    "Id": "7b044e69-a1db-41f7-b8fc-38ff7cdbd487",
+    "Text": "\u1559(\u21C0\u2038\u21BC\u2036)\u1557",
+    "Tags": [
+      "flexing",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 31
+  },
+  {
+    "Id": "4e8d6556-6a5b-4e3d-a315-9be3c5da0455",
+    "Text": "\u1566(\u00F2_\u00F3\u02C7)\u1564",
+    "Tags": [
+      "flexing",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 32
+  },
+  {
+    "Id": "cb06376b-5b0a-40a0-a39f-b86b5d1baa5b",
+    "Text": "\u2282(\u25C9\u203F\u25C9)\u3064",
+    "Tags": [
+      "cute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 33
+  },
+  {
+    "Id": "81949a78-401b-4a9e-b248-75902b1e901e",
+    "Text": "q(\u2742\u203F\u2742)p",
+    "Tags": [
+      "excited",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 34
+  },
+  {
+    "Id": "b355630f-e1f0-48a4-a973-2801f992549e",
+    "Text": "\u2299\uFE4F\u2299",
+    "Tags": [
+      "confused",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 35
+  },
+  {
+    "Id": "e01a35f7-8a6e-4139-857d-ade68f0dd474",
+    "Text": "\u00AF\\_(\u2299\uFE3F\u2299)_/\u00AF",
+    "Tags": [
+      "shrug",
+      "sad",
+      "confused",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 36
+  },
+  {
+    "Id": "641047cc-8d77-4e5c-aa58-82f3ddf67c0a",
+    "Text": "\u00B0\u203F\u203F\u00B0",
+    "Tags": [
+      "smile",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 37
+  },
+  {
+    "Id": "ccc55754-fae2-45b6-ba37-ed3c5810df47",
+    "Text": "(\u00B4\uFF65_\uFF65\u0060)",
+    "Tags": [
+      "worried",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 38
+  },
+  {
+    "Id": "303f3513-3f7b-4b94-9a8d-cfdd78b18bd4",
+    "Text": "\u0449\uFF08\uFF9F\u0414\uFF9F\u0449\uFF09",
+    "Tags": [
+      "shocked",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 39
+  },
+  {
+    "Id": "df7d973a-8f16-451e-a8e5-5100f4483232",
+    "Text": "\u0669(\u0E4F_\u0E4F)\u06F6",
+    "Tags": [
+      "staring",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 40
+  },
+  {
+    "Id": "88fe0275-484e-4ffc-9f41-922dea61a76b",
+    "Text": "\u1555( \u141B )\u1557",
+    "Tags": [
+      "happy",
+      "dance",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 41
+  },
+  {
+    "Id": "0f9cafb9-fa92-4ff4-99b9-556c7e5a79f5",
+    "Text": "(\u2299_\u25CE)",
+    "Tags": [
+      "confused",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 42
+  },
+  {
+    "Id": "ef14b889-0bc4-419c-b971-e8333c3898cd",
+    "Text": "\u30DF\u25CF\uFE4F\u2609\u30DF",
+    "Tags": [
+      "crazy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 43
+  },
+  {
+    "Id": "eba8a5bf-8bb2-40d0-abdf-14811fae64e8",
+    "Text": "\u30FD\u0F3C \u0CA0\u76CA\u0CA0 \u0F3D\uFF89",
+    "Tags": [
+      "angry",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 44
+  },
+  {
+    "Id": "30270cd0-da91-43e9-9c64-f29a6610746a",
+    "Text": "(\u0CA5\u2323\u0CA5)",
+    "Tags": [
+      "sad",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 45
+  },
+  {
+    "Id": "20ccd8cd-6854-4afd-90e9-a18f2890374e",
+    "Text": "(\u3065\uFFE3 \u00B3\uFFE3)\u3065",
+    "Tags": [
+      "hug",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 46
+  },
+  {
+    "Id": "c0563c5d-464a-4d83-ac7d-c959acf7b479",
+    "Text": "(\u3065\uFF61\u25D5\u203F\u203F\u25D5\uFF61)\u3065",
+    "Tags": [
+      "hug",
+      "cute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 47
+  },
+  {
+    "Id": "3dad3a96-2872-41f4-a999-9b68b49b7ac3",
+    "Text": "\uFF61\uFF9F( \uFF9F\u0B87\u2038\u0B87\uFF9F)\uFF9F\uFF61",
+    "Tags": [
+      "crying",
+      "sad",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 48
+  },
+  {
+    "Id": "e5b4a7fb-9306-4c07-a0b4-4d36acad8157",
+    "Text": "\u250C(\u3186\u3268\u3186)\u0283",
+    "Tags": [
+      "dance",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 49
+  },
+  {
+    "Id": "fc1bfd49-cb21-48b7-aa4d-84675484ec32",
+    "Text": "\uB208_\uB208",
+    "Tags": [
+      "sleepy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 50
+  },
+  {
+    "Id": "0e5a35fe-e2e2-432f-b054-df7a773033d7",
+    "Text": "(\u0E51\u2022\u0301 \u2083 \u2022\u0300\u0E51)",
+    "Tags": [
+      "shy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 51
+  },
+  {
+    "Id": "63069fe0-ed63-48af-9b1b-aebcce224b5f",
+    "Text": "\u25D4_\u25D4",
+    "Tags": [
+      "careless",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 52
+  },
+  {
+    "Id": "f63a2825-ea37-4f13-8821-ca1a19f6a970",
+    "Text": "\u2665\u203F\u2665",
+    "Tags": [
+      "love",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 53
+  },
+  {
+    "Id": "ca264a0f-b280-41b7-97dc-4d2a1f97b46e",
+    "Text": "( \u02D8 \u00B3\u02D8)\u2665",
+    "Tags": [
+      "kiss",
+      "love",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 54
+  },
+  {
+    "Id": "c453276e-4cf7-4e47-9a70-2a38526071c4",
+    "Text": "\u30FE(-_- )\u309E",
+    "Tags": [
+      "dance",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 55
+  },
+  {
+    "Id": "d7e25b49-da19-48fa-a9bd-a7891eefd24a",
+    "Text": "\u266A\u266A \u30FD(\u02C7\u2200\u02C7 )\u309E",
+    "Tags": [
+      "dance",
+      "music",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 56
+  },
+  {
+    "Id": "c36386d1-3628-4124-99be-4101fdf22215",
+    "Text": "\u0295 \u2022\u0301\u0608\u2022\u0300 \u208E",
+    "Tags": [
+      "bear",
+      "cute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 57
+  },
+  {
+    "Id": "98059018-f45d-41dc-a8f3-ea9f2857c497",
+    "Text": "\u10DA(\u2022\u0301\u2022\u0301\u10DA)",
+    "Tags": [
+      "fight",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 58
+  },
+  {
+    "Id": "d6c662fa-3769-4762-a292-befe1405faaa",
+    "Text": "(\u0E07\u0027\u0300-\u0027\u0301)\u0E07",
+    "Tags": [
+      "fight",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 59
+  },
+  {
+    "Id": "00d3a700-0c0d-49e0-9df1-7004a11dfde3",
+    "Text": "(\u1D54\u1D25\u1D54)",
+    "Tags": [
+      "seal",
+      "cute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 60
+  },
+  {
+    "Id": "8d995b7a-989d-4417-838e-788725504077",
+    "Text": "(\u053E\u2038 \u053E)",
+    "Tags": [
+      "confused",
+      "dislike",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 61
+  },
+  {
+    "Id": "29d6fb02-78e1-4c75-aae9-3509f16165ab",
+    "Text": "(\u2022\u0300\u1D17\u2022\u0301)\u0648 \u0311\u0311",
+    "Tags": [
+      "excited",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 62
+  },
+  {
+    "Id": "85a95bfb-c869-4e9f-a478-4763dcb2e214",
+    "Text": "[\u00AC\u00BA-\u00B0]\u00AC",
+    "Tags": [
+      "zombie",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 63
+  },
+  {
+    "Id": "b5b2755e-ef1d-4895-87ca-9bd9ab236227",
+    "Text": "(\u261E\uFF9F\u30EE\uFF9F)\u261E",
+    "Tags": [
+      "pointing",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 64
+  },
+  {
+    "Id": "6b85d0cc-356d-4e64-b0ce-f143869c4e7c",
+    "Text": "(\u3063\u2022\u0301\uFF61\u2022\u0301)\u266A\u266C",
+    "Tags": [
+      "music",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 65
+  },
+  {
+    "Id": "959d14b1-6eca-41b5-9e5d-9fd7cf48d548",
+    "Text": "\u2940.\u2940",
+    "Tags": [
+      "eye roll",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 66
+  },
+  {
+    "Id": "05d099ca-fdfb-4c8d-af35-759ed21788bc",
+    "Text": "(._.)",
+    "Tags": [
+      "plain",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 67
+  },
+  {
+    "Id": "2f35e9ed-d22d-4f58-a242-a25a88b58237",
+    "Text": "(\u2283\uFF61\u2022\u0301\u203F\u2022\u0300\uFF61)\u2283",
+    "Tags": [
+      "hug",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 68
+  },
+  {
+    "Id": "c3c8c5c1-ac2e-45ed-9aaa-6e1904df38e9",
+    "Text": "(\u3063\u02D8\u06A1\u02D8\u03C2)",
+    "Tags": [
+      "yum",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 69
+  },
+  {
+    "Id": "88757442-4b50-46a6-a4a1-35ea8bc4dc18",
+    "Text": "( \u0C20 \u035F\u0296 \u0C20)",
+    "Tags": [
+      "judging",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 70
+  },
+  {
+    "Id": "a49b2046-9f21-4ac0-9078-03a536ab2fb5",
+    "Text": "(\u0E07\u30C4)\u0E27",
+    "Tags": [
+      "fight",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 71
+  },
+  {
+    "Id": "80e6aa66-4411-40cd-be87-2239e8e877bf",
+    "Text": "(\u25E0\uFE4F\u25E0)",
+    "Tags": [
+      "satisfied",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 72
+  },
+  {
+    "Id": "f0ed28de-5d1c-411b-9a56-28f8472afda9",
+    "Text": "-\u0060\u10E6\u00B4-",
+    "Tags": [
+      "love",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 73
+  },
+  {
+    "Id": "cb85b49f-78f2-4c0d-97df-00c4e3de2454",
+    "Text": "~(^-^)~",
+    "Tags": [
+      "dance",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 74
+  },
+  {
+    "Id": "d8c04a0a-61d9-4570-bd7c-c466c3d96d8d",
+    "Text": "\\(\u1D54\u1D55\u1D54)/",
+    "Tags": [
+      "hug",
+      "happy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 75
+  },
+  {
+    "Id": "e02925b1-5fad-41aa-a443-098fc7eebacb",
+    "Text": "{\u0CA0\u0296\u0CA0}",
+    "Tags": [
+      "judging",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 76
+  },
+  {
+    "Id": "eb7ffc2f-a15b-4de0-9270-cd8e94581367",
+    "Text": ";-)",
+    "Tags": [
+      "wink",
+      "ascii",
+      "classic"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 77
+  },
+  {
+    "Id": "7f6b99cb-ed6d-4f42-ad57-ee2cb34241f7",
+    "Text": ":-D",
+    "Tags": [
+      "happy",
+      "ascii",
+      "classic"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 78
+  },
+  {
+    "Id": "ec02d2b4-c79d-4be7-b082-3bc1689a86e6",
+    "Text": ":-(",
+    "Tags": [
+      "sad",
+      "ascii",
+      "classic"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 79
+  },
+  {
+    "Id": "820c6e7a-3e33-4805-938c-f82e68839ec1",
+    "Text": ":\u0027(",
+    "Tags": [
+      "crying",
+      "sad",
+      "ascii",
+      "classic"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 80
+  },
+  {
+    "Id": "517e1ff0-f8ad-4724-b651-aba8b9bc97fe",
+    "Text": ":-O",
+    "Tags": [
+      "surprised",
+      "shocked",
+      "ascii",
+      "classic"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 81
+  },
+  {
+    "Id": "035a57ae-98b6-4850-8e9d-12c4a3389fbe",
+    "Text": ":-\\",
+    "Tags": [
+      "confused",
+      "ascii",
+      "classic"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 82
+  },
+  {
+    "Id": "4a5cb3cd-961c-4024-9e32-706c306f1a0b",
+    "Text": ":-P",
+    "Tags": [
+      "playful",
+      "ascii",
+      "classic"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 83
+  },
+  {
+    "Id": "ea1477d6-b26f-4327-9443-8db5ccd52277",
+    "Text": "\u003C3",
+    "Tags": [
+      "love",
+      "ascii",
+      "classic"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 84
+  },
+  {
+    "Id": "b5181415-c9b5-4717-92b9-8da3131183a1",
+    "Text": ":-*",
+    "Tags": [
+      "kiss",
+      "ascii",
+      "classic"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 85
+  },
+  {
+    "Id": "a8e97057-f850-4578-a684-630612c84042",
+    "Text": "(* ^ \u03C9 ^)",
+    "Tags": [
+      "happy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 86
+  },
+  {
+    "Id": "36ea44cf-7d05-442c-ace3-467f88390f13",
+    "Text": "\u30FD(\u30FB\u2200\u30FB)\uFF89",
+    "Tags": [
+      "happy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 87
+  },
+  {
+    "Id": "53a07ca9-d73d-4c7e-8499-943e3315533c",
+    "Text": "(o^\u25BD^o)",
+    "Tags": [
+      "happy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 88
+  },
+  {
+    "Id": "73f62364-513f-463f-9a03-0c52a457a6b2",
+    "Text": "\u003C(\uFFE3\uFE36\uFFE3)\u003E",
+    "Tags": [
+      "happy",
+      "satisfied",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 89
+  },
+  {
+    "Id": "e0d0d6cd-9ae0-4b93-9919-cbe639545d74",
+    "Text": "(\u2267\u25E1\u2266)",
+    "Tags": [
+      "happy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 90
+  },
+  {
+    "Id": "d98f29cc-9eef-4661-ae8e-ec2d3f4a34b9",
+    "Text": "(\u10E6\u02D8\u2323\u02D8\u10E6)",
+    "Tags": [
+      "love",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 91
+  },
+  {
+    "Id": "7f596160-2565-4a46-881f-a582b354e545",
+    "Text": "\u0669(\u2661\u03B5\u2661)\u06F6",
+    "Tags": [
+      "love",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 92
+  },
+  {
+    "Id": "35dc525c-af46-4873-8ea6-92c506ccd87f",
+    "Text": "(\u2764\u03C9\u2764)",
+    "Tags": [
+      "love",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 93
+  },
+  {
+    "Id": "0768381f-6703-4c65-9a1a-599a5724e398",
+    "Text": "(\u2044 \u2044\u2022\u2044\u03C9\u2044\u2022\u2044 \u2044)",
+    "Tags": [
+      "embarrassed",
+      "blushing",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 94
+  },
+  {
+    "Id": "c7e499ca-7724-4bcc-8f55-ed208b075bff",
+    "Text": "(//\u03C9//)",
+    "Tags": [
+      "embarrassed",
+      "blushing",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 95
+  },
+  {
+    "Id": "4fd6c614-f98e-4d3b-9439-af335450325e",
+    "Text": "(*/\u03C9\uFF3C)",
+    "Tags": [
+      "embarrassed",
+      "shy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 96
+  },
+  {
+    "Id": "3753437c-15dd-4c6c-880a-c8b01859dde7",
+    "Text": "(\uFFE3\u30D8\uFFE3)",
+    "Tags": [
+      "annoyed",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 97
+  },
+  {
+    "Id": "4808f2e2-604b-4b40-bae3-00c3e936e79a",
+    "Text": "(\uFF1E\uFE4F\uFF1C)",
+    "Tags": [
+      "annoyed",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 98
+  },
+  {
+    "Id": "90bdfef4-c86c-49eb-bac2-9c79ab3c538d",
+    "Text": "(\uFF03\u0060\u0414\u00B4)",
+    "Tags": [
+      "angry",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 99
+  },
+  {
+    "Id": "57c18138-8a43-4dfa-8c1c-989463e13ab7",
+    "Text": "\u30FD( \u0060\u0434\u00B4*)\u30CE",
+    "Tags": [
+      "angry",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 100
+  },
+  {
+    "Id": "5ef8fea0-21f4-4a47-ba2a-fe8b9b2c7b55",
+    "Text": "\u51F8(\u0060\u25B3\u00B4\uFF03)",
+    "Tags": [
+      "angry",
+      "middle finger",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 101
+  },
+  {
+    "Id": "b04e90f7-0ff4-4250-9036-c9e52bd93d5c",
+    "Text": "(T_T)",
+    "Tags": [
+      "crying",
+      "sad",
+      "ascii",
+      "classic"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 102
+  },
+  {
+    "Id": "885a886f-5160-4a09-bb10-24b79ad54b0d",
+    "Text": "(\u003E_\u003C)",
+    "Tags": [
+      "frustrated",
+      "pain",
+      "ascii",
+      "classic"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 103
+  },
+  {
+    "Id": "edaf4d2e-35cc-4239-8aaf-d0c2a5ffe666",
+    "Text": "(\u2565\uFE4F\u2565)",
+    "Tags": [
+      "crying",
+      "sad",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 104
+  },
+  {
+    "Id": "971e76ea-ed37-40f9-a56c-ce083aee8c19",
+    "Text": "(\uFF61\u2022\u0301\uFE3F\u2022\u0300\uFF61)",
+    "Tags": [
+      "sad",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 105
+  },
+  {
+    "Id": "9abe5ac1-e1f7-4c32-88f9-b6123da9ae7a",
+    "Text": "(\u00D7_\u00D7)",
+    "Tags": [
+      "pain",
+      "dizzy",
+      "ascii"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 106
+  },
+  {
+    "Id": "e7145831-ff9e-428f-bb9c-8d84f866e54c",
+    "Text": "(\u30CE\u03C9\u30FD)",
+    "Tags": [
+      "scared",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 107
+  },
+  {
+    "Id": "6c082be8-a0ce-498a-9504-8f04f9f107ca",
+    "Text": "\u03A3(\u00B0\u30ED\u00B0)",
+    "Tags": [
+      "shocked",
+      "scared",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 108
+  },
+  {
+    "Id": "4aace710-5505-4ef7-be36-8714b60ea0dd",
+    "Text": "\u2510(\uFFE3\u30D8\uFFE3)\u250C",
+    "Tags": [
+      "shrug",
+      "indifferent",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 109
+  },
+  {
+    "Id": "9c3c0c36-d33c-4973-9818-40f488fcd5c4",
+    "Text": "(\uFFE3\u03C9\uFFE3;)",
+    "Tags": [
+      "confused",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 110
+  },
+  {
+    "Id": "6bc81cb2-6f95-4a9a-9c23-5ab0870f1bd6",
+    "Text": "(\u30FB\u30FB?)",
+    "Tags": [
+      "confused",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 111
+  },
+  {
+    "Id": "740864a5-9ef9-43b9-a3cc-dbbfd6121444",
+    "Text": "(\u00AC_\u00AC)",
+    "Tags": [
+      "skeptical",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 112
+  },
+  {
+    "Id": "c2b3e5b7-6425-4bab-baeb-b3284f1bd0a7",
+    "Text": "(\u2192_\u2192)",
+    "Tags": [
+      "side-eye",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 113
+  },
+  {
+    "Id": "643da7ea-c721-44f9-a617-38b65c11b459",
+    "Text": "\u03A3(O_O)",
+    "Tags": [
+      "surprised",
+      "shocked",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 114
+  },
+  {
+    "Id": "c8ba9905-a7eb-4689-a5d4-cfc8ad573992",
+    "Text": "(o_O)",
+    "Tags": [
+      "surprised",
+      "confused",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 115
+  },
+  {
+    "Id": "8dda9fbb-5d7a-4fdd-93f6-7ec515d1d601",
+    "Text": "(*\u30FB\u03C9\u30FB)\uFF89",
+    "Tags": [
+      "greeting",
+      "wave",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 116
+  },
+  {
+    "Id": "7a40292a-8c7b-484d-9084-6dc8db0a5253",
+    "Text": "( \u00B4 \u25BD \u0060 )\uFF89",
+    "Tags": [
+      "greeting",
+      "wave",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 117
+  },
+  {
+    "Id": "c5c14f33-0a84-48be-a1c4-3efac0424a64",
+    "Text": "(\u3064\u2267\u25BD\u2266)\u3064",
+    "Tags": [
+      "hug",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 118
+  },
+  {
+    "Id": "9a677baf-3c22-4e29-a6bd-06e169cf03c3",
+    "Text": "\u2282( \u00B4 \u25BD \u0060 )\u2283",
+    "Tags": [
+      "hug",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 119
+  },
+  {
+    "Id": "9d39d20a-9c44-48c8-b1ca-9029ee04c3fe",
+    "Text": "(^_-)\u2261\u2606",
+    "Tags": [
+      "wink",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 120
+  },
+  {
+    "Id": "e4cea150-f84a-40a3-b9f4-acb7e397d1f7",
+    "Text": "(^_~)",
+    "Tags": [
+      "wink",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 121
+  },
+  {
+    "Id": "66609d09-825a-4012-a339-354b245797e7",
+    "Text": "m(_ _)m",
+    "Tags": [
+      "apology",
+      "bow",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 122
+  },
+  {
+    "Id": "c98475a1-7040-447c-9887-46e21b7eedfc",
+    "Text": "|\u03C9\uFF65)\uFF89",
+    "Tags": [
+      "peek",
+      "greeting",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 123
+  },
+  {
+    "Id": "b8ac5526-c67d-4293-8e86-f716411716fa",
+    "Text": "(\uFF0D.\uFF0D)...zzz",
+    "Tags": [
+      "sleepy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 124
+  },
+  {
+    "Id": "1a220ced-0945-4595-9650-4dc667803092",
+    "Text": "(=^\uFF65\u03C9\uFF65^=)",
+    "Tags": [
+      "cat",
+      "cute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 125
+  },
+  {
+    "Id": "5e9cd256-6f57-4778-af5a-25fc0165e063",
+    "Text": "(=^\uFF65\uFF6A\uFF65^=)",
+    "Tags": [
+      "cat",
+      "cute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 126
+  },
+  {
+    "Id": "e490d6f4-2af2-4783-a067-6251a017fb1c",
+    "Text": "U\u30FB\u1D25\u30FBU",
+    "Tags": [
+      "dog",
+      "cute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 127
+  },
+  {
+    "Id": "09aaae20-71e0-44f1-b22d-4c5c7d46420b",
+    "Text": "\uFF0F(\u2267 x \u2266)\uFF3C",
+    "Tags": [
+      "rabbit",
+      "cute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 128
+  },
+  {
+    "Id": "a3080b67-8eb4-4a07-bf28-425aa1f18cad",
+    "Text": "\u0AEE \u02F6\u1D54 \u1D55 \u1D54\u02F6 \u10D0",
+    "Tags": [
+      "rabbit",
+      "cute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 129
+  },
+  {
+    "Id": "b76d82de-2205-43db-89ad-1c8590991677",
+    "Text": "(\uFFE3(\u03C9)\uFFE3)",
+    "Tags": [
+      "pig",
+      "cute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 130
+  },
+  {
+    "Id": "b86d1a23-60a6-40a0-bdf1-bd0f0734eb98",
+    "Text": "(\uFF40\uFF65\u0398\uFF65\u00B4)",
+    "Tags": [
+      "bird",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 131
+  },
+  {
+    "Id": "a3625012-afb3-48e3-8540-0436bb23e25c",
+    "Text": "\u266A(/_ _ )/\u266A",
+    "Tags": [
+      "music",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 132
+  },
+  {
+    "Id": "30c3c3d8-525f-461a-a9e9-d87c86af17b2",
+    "Text": "(^_^\u266A)",
+    "Tags": [
+      "music",
+      "happy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 133
+  },
+  {
+    "Id": "df71a714-712b-496b-8131-a0cc96e111c7",
+    "Text": "( o\u02D8\u25E1\u02D8o) \u250Ciii\u2510",
+    "Tags": [
+      "food",
+      "coffee",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 134
+  },
+  {
+    "Id": "d91aa2d6-6250-44b2-b11e-91a2c9a54bc9",
+    "Text": "(\u2310\u25A0_\u25A0)",
+    "Tags": [
+      "cool",
+      "sunglasses",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 135
+  },
+  {
+    "Id": "f8ec8771-919b-4e22-bcbe-9b09ec7395ca",
+    "Text": "(\u25D5\u203F\u25D5\u273F)",
+    "Tags": [
+      "cute",
+      "flower",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 136
+  },
+  {
+    "Id": "772a2a1d-6b15-47a8-9ccd-4a2c09fc394b",
+    "Text": "_(:3 \u300D\u2220)_",
+    "Tags": [
+      "lazy",
+      "flop",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 137
+  },
+  {
+    "Id": "02cec120-331b-456a-9944-34bc9bae4028",
+    "Text": "XD",
+    "Tags": [
+      "laughing",
+      "ascii",
+      "classic"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 138
+  },
+  {
+    "Id": "4310c5bb-72f7-40c2-ab52-500b45630c99",
+    "Text": ":3",
+    "Tags": [
+      "cute",
+      "ascii"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 139
+  },
+  {
+    "Id": "784a16ca-753c-4d67-bb87-510b081b8103",
+    "Text": "^_^",
+    "Tags": [
+      "happy",
+      "ascii",
+      "classic"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 140
+  },
+  {
+    "Id": "39c15785-158c-4e22-9a39-639368c87367",
+    "Text": "\u003E:(",
+    "Tags": [
+      "angry",
+      "ascii",
+      "classic"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 141
+  },
+  {
+    "Id": "35bb62b5-92d8-4d97-a0a0-f9da559e0f35",
+    "Text": "(\uFF3E\u25BD\uFF3E)",
+    "Tags": [
+      "happy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 142
+  },
+  {
+    "Id": "c7e660cf-e0fc-439a-a082-aec25c878ae4",
+    "Text": "(\u2267\u25BD\u2266)",
+    "Tags": [
+      "happy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 143
+  },
+  {
+    "Id": "7ca36bec-0ca5-4bf6-ab39-a1fdfa176435",
+    "Text": "(\u00B4\u2207\uFF40)",
+    "Tags": [
+      "happy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 144
+  },
+  {
+    "Id": "00aa7900-72ec-451d-bdb8-7028990bf0cf",
+    "Text": "(\u0E51\u02C3\u1D17\u02C2)\uFEED",
+    "Tags": [
+      "happy",
+      "cheer",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 145
+  },
+  {
+    "Id": "19e4acd5-fd0b-448f-b7a9-d20068aa2a4a",
+    "Text": "(\uFF3E\u03C9\uFF3E)",
+    "Tags": [
+      "happy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 146
+  },
+  {
+    "Id": "7f62062c-5da7-4acd-8f87-8247222600b3",
+    "Text": "( \u02D9\u25BF\u02D9 )",
+    "Tags": [
+      "happy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 147
+  },
+  {
+    "Id": "4d7ab891-9418-4051-90b9-851851d1c35b",
+    "Text": "(\u25CF\u00B4\u03C9\uFF40\u25CF)",
+    "Tags": [
+      "happy",
+      "blushing",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 148
+  },
+  {
+    "Id": "6667897f-ac30-40dc-90ca-05c74cabd051",
+    "Text": "(\u2661\u00B0\u25BD\u00B0\u2661)",
+    "Tags": [
+      "love",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 149
+  },
+  {
+    "Id": "c83f37e4-5a49-4cf2-9bab-42d673be03cf",
+    "Text": "(\u25CD\u2022\u1D17\u2022\u25CD)\u2764",
+    "Tags": [
+      "love",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 150
+  },
+  {
+    "Id": "e470d1c3-bea3-4901-ac8f-226dd8c74a88",
+    "Text": "\u30FD(\u2661\u203F\u2661)\u30CE",
+    "Tags": [
+      "love",
+      "excited",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 151
+  },
+  {
+    "Id": "f8b76d1e-7001-498e-8873-738fa22999a5",
+    "Text": "(\u00B4\uFF1B\u03C9\uFF1B\uFF40)",
+    "Tags": [
+      "crying",
+      "sad",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 152
+  },
+  {
+    "Id": "d665d14c-7e88-4a67-88b8-f320fb60a45c",
+    "Text": "(;_;)",
+    "Tags": [
+      "crying",
+      "sad",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 153
+  },
+  {
+    "Id": "a18a6b99-bc37-4366-afe3-47d457ed80f1",
+    "Text": "\u30FD(\uFF40\u0414\u00B4)\uFF89",
+    "Tags": [
+      "angry",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 154
+  },
+  {
+    "Id": "7235680c-d6a1-475c-b84f-345b4b80775b",
+    "Text": "(\uFF1B\uFFE3\u0414\uFFE3)",
+    "Tags": [
+      "annoyed",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 155
+  },
+  {
+    "Id": "6e5d342d-c8da-468d-8388-9442c0299be2",
+    "Text": "(-_-\u30E1)",
+    "Tags": [
+      "angry",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 156
+  },
+  {
+    "Id": "59037aac-d08d-49e5-bc5c-730f6d6811f6",
+    "Text": "(\u00B0o\u00B0)",
+    "Tags": [
+      "surprised",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 157
+  },
+  {
+    "Id": "4bbfb23b-68bf-4191-a95d-0d6c649fa125",
+    "Text": "(\uFF9F\uFF9B\uFF9F)",
+    "Tags": [
+      "shocked",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 158
+  },
+  {
+    "Id": "d57d4299-a853-4e64-836c-35831e11855d",
+    "Text": "w(\uFF9Fo\uFF9F)w",
+    "Tags": [
+      "surprised",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 159
+  },
+  {
+    "Id": "ee60014d-741c-4692-8159-ace8a5b2e61b",
+    "Text": "(\u30FB_\u30FB?)",
+    "Tags": [
+      "confused",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 160
+  },
+  {
+    "Id": "730ba79b-0c97-4440-8f5d-d88621b0cc4c",
+    "Text": "(\u00B0\u30D8\u00B0)",
+    "Tags": [
+      "confused",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 161
+  },
+  {
+    "Id": "950a70c0-8810-4cfc-9bfc-639b910db443",
+    "Text": "(\u30FB(\u30A7)\u30FB)",
+    "Tags": [
+      "cute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 162
+  },
+  {
+    "Id": "dd2e281a-61d3-4bb1-995b-7deb24c6ac8b",
+    "Text": "(\u25D5\u1D25\u25D5)",
+    "Tags": [
+      "cute",
+      "animal",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 163
+  },
+  {
+    "Id": "0c947fba-7270-49e6-a38d-db4898b9b7fa",
+    "Text": "(\u227D\u072B\u227C)",
+    "Tags": [
+      "cat",
+      "cute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 164
+  },
+  {
+    "Id": "eb7de6b9-2961-418e-8a24-b090f0974e2a",
+    "Text": "\u30FE(\uFF3E\u2207\uFF3E)",
+    "Tags": [
+      "greeting",
+      "wave",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 165
+  },
+  {
+    "Id": "2c8643ee-73bf-4da9-98bb-f51a688e2786",
+    "Text": "(\u30FB\u2200\u30FB)\u30CE",
+    "Tags": [
+      "greeting",
+      "wave",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 166
+  },
+  {
+    "Id": "231c633f-7e16-4efb-8083-844ae5202d86",
+    "Text": "\\(^o^)/",
+    "Tags": [
+      "excited",
+      "celebrate",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 167
+  },
+  {
+    "Id": "70a33647-09f8-4d0a-8442-ba50560c4575",
+    "Text": "\uFF3C(\uFFE3\u25BD\uFFE3)\uFF0F",
+    "Tags": [
+      "excited",
+      "celebrate",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 168
+  },
+  {
+    "Id": "b6830f41-1a2f-403a-a6b6-510e317d7054",
+    "Text": "( \u02D8\u03C9\u02D8 )\uFF7D\uFF94\uFF67",
+    "Tags": [
+      "sleepy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 169
+  },
+  {
+    "Id": "1fb4e911-ac19-4f5b-84ef-51fcb43c93f9",
+    "Text": "(=____=)",
+    "Tags": [
+      "tired",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 170
+  },
+  {
+    "Id": "51abde90-16c8-493f-a258-3051b362830c",
+    "Text": "(\uFFE3\u30FC\uFFE3)",
+    "Tags": [
+      "smug",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 171
+  },
+  {
+    "Id": "9d369e32-b14a-4917-8c91-2930451c9897",
+    "Text": "(\u00AC\u203F\u00AC)",
+    "Tags": [
+      "smug",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 172
+  },
+  {
+    "Id": "9a5db815-67b0-48c1-87f7-35845a6b9500",
+    "Text": "(\u0E51\u2022\u1D17\u2022\u0E51)",
+    "Tags": [
+      "cute",
+      "happy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 173
+  },
+  {
+    "Id": "19e8f1a1-a7b2-4d45-9878-dec6accca3ff",
+    "Text": "(,,\u003E\u03C9\u003C,,)",
+    "Tags": [
+      "cute",
+      "embarrassed",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 174
+  },
+  {
+    "Id": "170c246e-96ea-48f5-9754-3d724884663d",
+    "Text": "(\u0E51\u02D9\u2765\u02D9\u0E51)",
+    "Tags": [
+      "kiss",
+      "love",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 175
+  },
+  {
+    "Id": "e54669ba-dd4d-4532-869f-36d8792d2866",
+    "Text": "(\u0E07 \u0E37\u25BF \u0E37)\u0E27",
+    "Tags": [
+      "dance",
+      "happy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 176
+  },
+  {
+    "Id": "1b299961-e51e-43e5-a823-e1cc535726db",
+    "Text": "(\u00B4\u00B7\u03C9\u00B7\uFF40)",
+    "Tags": [
+      "sad",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 177
+  },
+  {
+    "Id": "fc2e243b-a3f5-4d21-81ba-c08372e40f81",
+    "Text": "( \u00B0\uA4AB\u00B0 )",
+    "Tags": [
+      "surprised",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 178
+  },
+  {
+    "Id": "44d70218-3c74-47dc-aca4-c7b67daeaed6",
+    "Text": "(\u0E05\u03C9\u0E05\uFF40)",
+    "Tags": [
+      "cat",
+      "cute",
+      "embarrassed",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 179
+  },
+  {
+    "Id": "8d7f7ca9-f83a-4056-bc82-fed4a8d7ee16",
+    "Text": "(\u3003\uFF89\u0434\uFF89)",
+    "Tags": [
+      "embarrassed",
+      "shy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 180
+  },
+  {
+    "Id": "df73e558-81bf-4cac-aa35-d309918138f6",
+    "Text": "( \u00BA\u8A00\u00BA)",
+    "Tags": [
+      "shocked",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 181
+  },
+  {
+    "Id": "4ca8e899-4bf4-4755-8797-a5449d26dc9e",
+    "Text": "(\u0E51- -\u0E51)\u2026zZZ",
+    "Tags": [
+      "sleepy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 182
+  },
+  {
+    "Id": "61704f1f-7870-45f2-b391-0d2a2e99ec40",
+    "Text": "(\u2741\u00B4\u03C9\uFF40\u2741)",
+    "Tags": [
+      "happy",
+      "cute",
+      "flower",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 183
+  },
+  {
+    "Id": "c2ed5ce3-290e-4643-8bab-07108348e963",
+    "Text": "\u30FD(\uFF40\uFF65\u03C9\uFF65\u00B4)\uFF89",
+    "Tags": [
+      "determined",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 184
+  },
+  {
+    "Id": "c44bc95b-d229-4a31-8120-04ae6879c4e9",
+    "Text": "(\u25CD\u02C3\u15DC\u02C2\u25CD)",
+    "Tags": [
+      "happy",
+      "greeting",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 185
+  },
+  {
+    "Id": "0fd70542-06fc-40cc-bcfe-e3cd204c8968",
+    "Text": "(\u0E51\u2022\u3141\u2022\u0E51)",
+    "Tags": [
+      "surprised",
+      "greeting",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 186
+  },
+  {
+    "Id": "7e8951de-ff69-4eb3-9907-8d1eea3a6a63",
+    "Text": "( \uFF9F\u0E14\uFF9F)\uFF89\uFF7C",
+    "Tags": [
+      "goodbye",
+      "wave",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 187
+  },
+  {
+    "Id": "2a86b756-daad-4ce3-b541-38a48b451eff",
+    "Text": "(\u0E51\u2022\u0300o\u2022\u0301\u0E51)\u06F6",
+    "Tags": [
+      "determined",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 188
+  },
+  {
+    "Id": "0171b05d-ea1a-4051-a35b-8e2facc7a0c0",
+    "Text": "\u208D\u1422.\u02EC.\u1422\u208E",
+    "Tags": [
+      "cute",
+      "animal",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 189
+  },
+  {
+    "Id": "7a321e75-d75c-4a05-8aef-76ed6829304c",
+    "Text": "\u03B5( \u03B5\u2022o\u2022)\u044D\u3002\u309C",
+    "Tags": [
+      "cute",
+      "swim",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 190
+  },
+  {
+    "Id": "d6e0e665-efab-41d3-a340-82f2e7144eaa",
+    "Text": "(=\u2460\u03C9\u2460=)",
+    "Tags": [
+      "cat",
+      "cute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 191
+  },
+  {
+    "Id": "01faffbf-da3d-45b1-81a3-4d6a86e49b15",
+    "Text": "(^_^)",
+    "Tags": [
+      "happy",
+      "ascii"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 192
+  },
+  {
+    "Id": "b307b4e5-a2aa-4fab-9602-7625f35b4c09",
+    "Text": "(^\u25BD^)",
+    "Tags": [
+      "happy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 193
+  },
+  {
+    "Id": "18cbbdad-5497-4dfc-91c3-6f1abba0cecb",
+    "Text": "(\u2605^O^\u2605)",
+    "Tags": [
+      "happy",
+      "excited",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 194
+  },
+  {
+    "Id": "2681722c-58f6-4be7-8069-f4aa0ca96e0b",
+    "Text": "(*^\u25BD^*)",
+    "Tags": [
+      "happy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 195
+  },
+  {
+    "Id": "22c46bf9-f734-4bbb-830b-28c088be21f5",
+    "Text": "\uFF3C(^o^)\uFF0F",
+    "Tags": [
+      "happy",
+      "celebrate",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 196
+  },
+  {
+    "Id": "53281804-a54f-4a32-a230-bfcbe3788317",
+    "Text": "(\u2312\u25BD\u2312)\u2606",
+    "Tags": [
+      "happy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 197
+  },
+  {
+    "Id": "6a9351ae-eb99-41bc-99f6-fb18ddd38787",
+    "Text": "\u0669(\u25D5\u203F\u25D5)\u06F6",
+    "Tags": [
+      "happy",
+      "excited",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 198
+  },
+  {
+    "Id": "8464c255-de09-48e1-ba98-dc333f660a93",
+    "Text": "(\u3063\u02D8\u03C9\u02D8c)",
+    "Tags": [
+      "happy",
+      "content",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 199
+  },
+  {
+    "Id": "63b53ac4-838f-4926-ba47-a299abf1b6cb",
+    "Text": "(*\u2267\u03C9\u2266*)",
+    "Tags": [
+      "happy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 200
+  },
+  {
+    "Id": "f1c2131f-4eaf-438e-a0a6-3b46d9703894",
+    "Text": "o(\u2267\u25BD\u2266)o",
+    "Tags": [
+      "happy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 201
+  },
+  {
+    "Id": "7144422d-c0cc-4118-8d23-01dd3829a2a5",
+    "Text": "(^o^)/",
+    "Tags": [
+      "happy",
+      "greeting",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 202
+  },
+  {
+    "Id": "0a6d3bdb-ee7e-4182-b6ea-f8b343f097fa",
+    "Text": "(\u00B4\uFF61\u2022 \u1D55 \u2022\uFF61\u0060)",
+    "Tags": [
+      "love",
+      "cute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 203
+  },
+  {
+    "Id": "2f49d1e0-28b5-4e63-88e5-d7921375b77f",
+    "Text": "\u2661(\u02C3\u0348 \u0AA6 \u02C2\u0348 \u0F36 )",
+    "Tags": [
+      "love",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 204
+  },
+  {
+    "Id": "43ba4b6c-b43d-4366-9c9a-f33d08f4c011",
+    "Text": "(\u706C\u2665\u03C9\u2665\u706C)",
+    "Tags": [
+      "love",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 205
+  },
+  {
+    "Id": "4e0d5c53-106e-48c0-bec7-41ed5bd325d8",
+    "Text": "(\u00B4\u2661\u203F\u2661\u0060)",
+    "Tags": [
+      "love",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 206
+  },
+  {
+    "Id": "c8cedca2-dd66-4931-a2f8-ce80a6c4dee3",
+    "Text": "(*\u00AF\uFE36\u00AF*)",
+    "Tags": [
+      "love",
+      "content",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 207
+  },
+  {
+    "Id": "7bc2a2fd-6cba-492d-842b-3f1a1deff1c0",
+    "Text": "\u2661(\u0E51\u003E \u0A0A \u003C)",
+    "Tags": [
+      "love",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 208
+  },
+  {
+    "Id": "07930a78-177d-42e6-9c5b-a136c6b6aff2",
+    "Text": "(\u3063\u00B4\u03C9\u0060c)\u2661",
+    "Tags": [
+      "love",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 209
+  },
+  {
+    "Id": "dc4a021d-fd2f-4277-83ff-525419029ce2",
+    "Text": "(\u25D5\u203F\u25D5)\u2661",
+    "Tags": [
+      "love",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 210
+  },
+  {
+    "Id": "cac72ccf-9b01-470d-9975-b7b311ce44e7",
+    "Text": "(\u3063\u02D8\u0329\u256D\u256E\u02D8\u0329)\u3063",
+    "Tags": [
+      "sad",
+      "crying",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 211
+  },
+  {
+    "Id": "ee6922f2-fa44-42cb-abf1-2ea8f1878772",
+    "Text": "(\u3063\u02D8\u0329\uFE39\u02D8\u0329)\u3063",
+    "Tags": [
+      "sad",
+      "crying",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 212
+  },
+  {
+    "Id": "366b2817-bad0-48e6-8df0-d9c3b1f8a959",
+    "Text": "(\u30CE_\u003C\u3002)",
+    "Tags": [
+      "sad",
+      "crying",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 213
+  },
+  {
+    "Id": "52b9e323-81d4-489f-a90b-6619916f51d3",
+    "Text": "(\u00B4\uFF1B\uFE39\uFF1B\u0060)",
+    "Tags": [
+      "sad",
+      "crying",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 214
+  },
+  {
+    "Id": "2c4c9dcf-8e11-4991-8519-b75fa60b6075",
+    "Text": "o(T\u30D8To)",
+    "Tags": [
+      "sad",
+      "crying",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 215
+  },
+  {
+    "Id": "404e9000-5fa3-46b6-9212-a65cab0f40a5",
+    "Text": "\u0669(\u0E51\u0060^\u00B4\u0E51)\u06F6",
+    "Tags": [
+      "angry",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 216
+  },
+  {
+    "Id": "dd14fed7-8ac3-48d1-bccc-372981151079",
+    "Text": "(\u256C \u00D2\uFE4F\u00D3)",
+    "Tags": [
+      "angry",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 217
+  },
+  {
+    "Id": "fe1b50eb-77c7-402e-b274-c88ce9b578ff",
+    "Text": "(\u30CE\u00B0\u76CA\u00B0)\u30CE",
+    "Tags": [
+      "angry",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 218
+  },
+  {
+    "Id": "39ef3590-298d-4553-bb2a-775ed08c09b3",
+    "Text": "(\u0060\u76BF\u00B4)",
+    "Tags": [
+      "angry",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 219
+  },
+  {
+    "Id": "19d0aa54-58de-44d1-b702-32a9059200e3",
+    "Text": "(\u30FB_\u30FB;)",
+    "Tags": [
+      "confused",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 220
+  },
+  {
+    "Id": "fd3d9ca8-9590-4a99-b8a5-469d468bc291",
+    "Text": "\u03A3(\u00B0\u25B3\u00B0|||)",
+    "Tags": [
+      "surprised",
+      "shocked",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 221
+  },
+  {
+    "Id": "dc8bc86e-f03f-46b2-88ef-0dacfe952c49",
+    "Text": "(\uFFE3\u25A1\uFFE3;)",
+    "Tags": [
+      "surprised",
+      "shocked",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 222
+  },
+  {
+    "Id": "88817df3-d582-491b-800e-869fe085e9c2",
+    "Text": "(\u00B0\u30ED\u00B0) !",
+    "Tags": [
+      "surprised",
+      "shocked",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 223
+  },
+  {
+    "Id": "23846acc-c6f1-4618-957a-73a474723a5c",
+    "Text": "(\u2299_\u2609)",
+    "Tags": [
+      "surprised",
+      "confused",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 224
+  },
+  {
+    "Id": "a05ee9b7-3205-41e5-94b4-1994038df3e8",
+    "Text": "(\u30FB\u30FB;)",
+    "Tags": [
+      "confused",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 225
+  },
+  {
+    "Id": "3f2e92bc-769b-4d07-9f35-ded54136f615",
+    "Text": "\u30FD(\uFF9F\u3007\uFF9F)\uFF89",
+    "Tags": [
+      "surprised",
+      "shocked",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 226
+  },
+  {
+    "Id": "8ec05f2a-62c6-4b78-8e66-f3ce65c3e2f0",
+    "Text": "\u4E41( \u25D4 \u0C6A\u25D4)\u310F",
+    "Tags": [
+      "shrug",
+      "indifferent",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 227
+  },
+  {
+    "Id": "66dc89dc-aaa2-4ab6-8e5e-a2f22baf63f8",
+    "Text": "\u4E41(\u00B0\u3141\u00B0\u4E41)",
+    "Tags": [
+      "shrug",
+      "surprised",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 228
+  },
+  {
+    "Id": "7cf3aade-03be-4816-b6f2-c98cbf3c159c",
+    "Text": "\u2510(\u0027\uFF5E\u0060\uFF1B)\u250C",
+    "Tags": [
+      "shrug",
+      "confused",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 229
+  },
+  {
+    "Id": "afd6fe5e-5277-486e-a10f-b3b4b4172053",
+    "Text": "\u0669(\u0E51\u1D52\u0334\u0336\u0337\u1DC4\uFE4F\u1D52\u0334\u0336\u0337\u1DC5\u0E51)\u06F6",
+    "Tags": [
+      "shrug",
+      "sad",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 230
+  },
+  {
+    "Id": "29b84a98-6699-4869-ba47-9fefc84dc340",
+    "Text": "(\u30CE\u0CA0\u76CA\u0CA0)\u30CE\u5F61\u253B\u2501\u253B",
+    "Tags": [
+      "table flip",
+      "angry",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 231
+  },
+  {
+    "Id": "26f25c30-72f8-4c6d-a14e-a269053b503d",
+    "Text": "(\u2229\u0CA0_\u0CA0)\u2283\u5F61\u2606\u2564\u2566\u2564\u2564",
+    "Tags": [
+      "table flip",
+      "angry",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 232
+  },
+  {
+    "Id": "0875584c-c4fd-44f6-88b3-ee2a6f29fc23",
+    "Text": "(\uFFE3\u25BD\uFFE3*)\u309E",
+    "Tags": [
+      "embarrassed",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 233
+  },
+  {
+    "Id": "5cd6bed9-603e-4281-9466-1c0941f35125",
+    "Text": "(*/\u25BD\uFF3C*)",
+    "Tags": [
+      "embarrassed",
+      "shy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 234
+  },
+  {
+    "Id": "ccf796da-6303-474e-9325-9293a5b9909c",
+    "Text": "(\u3003\u03C9\u3003)",
+    "Tags": [
+      "embarrassed",
+      "blushing",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 235
+  },
+  {
+    "Id": "47d6e48e-e5bb-4f41-a5c7-6f98324e2ced",
+    "Text": "(\u30CE\u25BD\u3003)",
+    "Tags": [
+      "embarrassed",
+      "shy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 236
+  },
+  {
+    "Id": "b359fd33-5592-4b7e-8876-6f4053bc4c8e",
+    "Text": "(-_-) zzz",
+    "Tags": [
+      "sleepy",
+      "ascii"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 237
+  },
+  {
+    "Id": "67c3d488-cbc2-4ca0-bd6d-3baf68abb73e",
+    "Text": "(\uFF61-\u03C9-)zzz",
+    "Tags": [
+      "sleepy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 238
+  },
+  {
+    "Id": "f37be7a8-2b43-4c43-ad3e-5462d74bbb10",
+    "Text": "(_ _)\u3002\u309CzzZ",
+    "Tags": [
+      "sleepy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 239
+  },
+  {
+    "Id": "74e0055d-9f84-4043-a301-b40167bc27dc",
+    "Text": "(\u1D17\u02F3\u1D17)zzz\u2026",
+    "Tags": [
+      "sleepy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 240
+  },
+  {
+    "Id": "b8a42e64-0e76-4a5a-82f6-b47230e5d081",
+    "Text": "(\u1D17_\u1D17\u3002)",
+    "Tags": [
+      "sleepy",
+      "tired",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 241
+  },
+  {
+    "Id": "d3bc5fad-419d-4b2d-ab90-af482c59cffb",
+    "Text": "(\u3147\u3268\u3147)",
+    "Tags": [
+      "shy",
+      "cute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 242
+  },
+  {
+    "Id": "4240fd3e-6c8f-41f6-a0a2-e0d4658e30ff",
+    "Text": "(\uFF3E\u2022 \u03C9 \u2022\uFF3E)",
+    "Tags": [
+      "cat",
+      "cute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 243
+  },
+  {
+    "Id": "9359d490-4079-4eea-8553-4d9dd7048009",
+    "Text": "\u222A\uFF65\u03C9\uFF65\u222A",
+    "Tags": [
+      "dog",
+      "cute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 244
+  },
+  {
+    "Id": "4d5426b2-7037-4071-a277-3490fe5194af",
+    "Text": "(\u00B4\u30FB\u03C9\u30FB\u0060)",
+    "Tags": [
+      "soft",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 245
+  },
+  {
+    "Id": "305d07c6-6168-4d74-8d75-e31c7e0dbab5",
+    "Text": "(\uFF3E\u25BD\uFF3E)/",
+    "Tags": [
+      "greeting",
+      "wave",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 246
+  },
+  {
+    "Id": "2b5916cc-0a36-4101-b6a4-7f4d7bb9200f",
+    "Text": "(o\u00B4\u25BD\u0060o)\uFF89",
+    "Tags": [
+      "greeting",
+      "wave",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 247
+  },
+  {
+    "Id": "45bb0552-7f58-425d-a665-3eb52555948d",
+    "Text": "\u261C(\uFF9F\u30EE\uFF9F\u261C)",
+    "Tags": [
+      "pointing",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 248
+  },
+  {
+    "Id": "5b5a60cb-a62d-4347-8089-feb751f14f6e",
+    "Text": "( \u02D8 \u1D17\u02D8 )",
+    "Tags": [
+      "smirk",
+      "content",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 249
+  },
+  {
+    "Id": "98c9f754-bcc1-462d-9e59-24e710463f1f",
+    "Text": "(\u00AC\u03C9\u00AC)",
+    "Tags": [
+      "smirk",
+      "mischievous",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 250
+  },
+  {
+    "Id": "7e0300b2-1a33-4613-9c53-29088b37d709",
+    "Text": "(\u30FC\u30FC;)",
+    "Tags": [
+      "skeptical",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 251
+  },
+  {
+    "Id": "70c31136-d3aa-4f3a-a7cb-d7077c42ea62",
+    "Text": "(\uFFE2_\uFFE2;)",
+    "Tags": [
+      "skeptical",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 252
+  },
+  {
+    "Id": "abcb0710-359a-42e4-a973-a3ae9d60c966",
+    "Text": "\u30FD(^o^)\u4E3F",
+    "Tags": [
+      "excited",
+      "celebrate",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 253
+  },
+  {
+    "Id": "d96227da-97e9-4d9c-ad9f-255588bfa5c0",
+    "Text": "(\u30CE\u2267\u2200\u2266)\u30CE",
+    "Tags": [
+      "excited",
+      "celebrate",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 254
+  },
+  {
+    "Id": "41007628-ce91-4e34-95ca-24bd07a5562c",
+    "Text": "\\(\u2605\u03C9\u2605)/",
+    "Tags": [
+      "excited",
+      "celebrate",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 255
+  },
+  {
+    "Id": "58e42c10-9c2b-4ee0-8057-f1014f08c1af",
+    "Text": "(\uFF61\u25D5\u1D17\u25D5\uFF61)",
+    "Tags": [
+      "happy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 256
+  },
+  {
+    "Id": "797ae83d-d653-4c68-8350-933cf4824f0d",
+    "Text": "(\u30CE\u25D5\u30EE\u25D5)\u30CE",
+    "Tags": [
+      "happy",
+      "excited",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 257
+  },
+  {
+    "Id": "10a5dec6-0c7e-4021-a415-5ff0a4e8c17c",
+    "Text": "\u0669(\u2040\u15E2\u2040)\u06F6",
+    "Tags": [
+      "happy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 258
+  },
+  {
+    "Id": "717583ad-2f46-4f3e-a3b1-06a966bf2af6",
+    "Text": "(\u0E51\u275B\u1D17\u275B\u0E51)",
+    "Tags": [
+      "happy",
+      "content",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 259
+  },
+  {
+    "Id": "eae319eb-f7b2-40ab-927f-fee715dd24f3",
+    "Text": "\u30FD(\u2267\u03C9\u2266)\u30CE",
+    "Tags": [
+      "happy",
+      "excited",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 260
+  },
+  {
+    "Id": "394407bf-ba5c-4cf7-9772-0b381554468d",
+    "Text": "(\u25CD\u2022\u03C9\u2022\u25CD)",
+    "Tags": [
+      "happy",
+      "cute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 261
+  },
+  {
+    "Id": "b497dc03-f068-4874-be6f-36717c1c7b8d",
+    "Text": "(\u02D8\u25E1\u02D8)\u2661",
+    "Tags": [
+      "love",
+      "content",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 262
+  },
+  {
+    "Id": "7756aa89-f030-48e2-8142-02992e0813f3",
+    "Text": "(\u0E51\u26613\u2661\u0E51)",
+    "Tags": [
+      "love",
+      "kiss",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 263
+  },
+  {
+    "Id": "c4eceb8b-fbc5-472b-948f-c26c1763df5e",
+    "Text": "(\u2661 \u003E\u1D17\u003C \u2661)",
+    "Tags": [
+      "love",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 264
+  },
+  {
+    "Id": "db2a9d5a-e8d1-4cd6-b7cc-d1262c672f65",
+    "Text": "\u10DA(\u2661\u203F\u2661\u10DA)",
+    "Tags": [
+      "love",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 265
+  },
+  {
+    "Id": "84e27de8-d22f-413a-819f-b5f97faaed8d",
+    "Text": "(\u3063\u2661\u203F\u2661)\u3063",
+    "Tags": [
+      "love",
+      "hug",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 266
+  },
+  {
+    "Id": "c5bdcf91-eac4-43a3-a2cd-5c70c2eaf843",
+    "Text": "\u2661\u30FD(\u00B0\u25BD\u00B0)\u30CE\u2661",
+    "Tags": [
+      "love",
+      "excited",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 267
+  },
+  {
+    "Id": "ff17ae1a-282d-42d5-b630-9e356a14eda6",
+    "Text": "(\uFF61T\u2313T\uFF61)",
+    "Tags": [
+      "sad",
+      "crying",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 268
+  },
+  {
+    "Id": "c60bcf60-43b7-4555-afb0-69a532b1fc75",
+    "Text": "(\u4E2A_\u4E2A)",
+    "Tags": [
+      "sad",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 269
+  },
+  {
+    "Id": "720e45e1-f881-4f95-bc97-2fb9ddc2ca42",
+    "Text": "(\u1D5F\uFE4F\u1D5F)",
+    "Tags": [
+      "sad",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 270
+  },
+  {
+    "Id": "49cf5b49-3f8e-4874-a1fd-b28bc1aafdb1",
+    "Text": "(\u1D17\uFE3F\u1D17)",
+    "Tags": [
+      "sad",
+      "disappointed",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 271
+  },
+  {
+    "Id": "c4edfcad-b114-4af1-b763-dda0910675c2",
+    "Text": "(\u00AF\uFE43\u00AF)",
+    "Tags": [
+      "sad",
+      "tired",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 272
+  },
+  {
+    "Id": "0446f2c8-42ec-4a5d-a835-dca64c87e1b4",
+    "Text": "(\u03C0\u30FC\u03C0)",
+    "Tags": [
+      "crying",
+      "sad",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 273
+  },
+  {
+    "Id": "fcb65a0f-23f4-4cbc-8c14-50fad3901291",
+    "Text": "\u30FD(#\u0060\u0414\u00B4)\u30CE",
+    "Tags": [
+      "angry",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 274
+  },
+  {
+    "Id": "e90af719-929c-4680-858f-fdaab11c9947",
+    "Text": "(\u30CE\uA426\u00B0\u76CA\u00B0)\u30CE",
+    "Tags": [
+      "angry",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 275
+  },
+  {
+    "Id": "83f1ad8c-3ea8-45e5-b6f3-39c2db76b620",
+    "Text": "\u03A8(\u0E51\u0060\u76BF\u00B4\u0E51)\u03A8",
+    "Tags": [
+      "angry",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 276
+  },
+  {
+    "Id": "3ac312c9-0c48-4633-b6ed-26c45cd0ff5c",
+    "Text": "(\u3065 \u25CF\u2500\u25CF )\u3065",
+    "Tags": [
+      "angry",
+      "fight",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 277
+  },
+  {
+    "Id": "cf5c6bd2-751a-4bb8-b28e-ddd30b3d4e41",
+    "Text": "(\u0060\u76CA\u00B4)",
+    "Tags": [
+      "angry",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 278
+  },
+  {
+    "Id": "3008138b-abb9-413b-9cb9-38260911af27",
+    "Text": "(\u0482 \u0060\u0437\u00B4)",
+    "Tags": [
+      "angry",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 279
+  },
+  {
+    "Id": "b667ff6c-b7fe-4bbe-afa3-bda75002aa04",
+    "Text": "(\u30FB\u2200\u30FB;)",
+    "Tags": [
+      "confused",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 280
+  },
+  {
+    "Id": "3376098f-807e-461c-b179-74186730a4e9",
+    "Text": "(\u0298\u15E9\u0298\u0027)",
+    "Tags": [
+      "surprised",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 281
+  },
+  {
+    "Id": "515b778b-7769-431f-9561-d24ae2a1dcef",
+    "Text": "(\u25C9\u0398\u25C9)",
+    "Tags": [
+      "surprised",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 282
+  },
+  {
+    "Id": "e21dd32d-857c-48c3-b29a-3b2ff098356f",
+    "Text": "\u30FD(\u00B0\u3007\u00B0)\u30CE",
+    "Tags": [
+      "surprised",
+      "shocked",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 283
+  },
+  {
+    "Id": "5db2841f-8cb6-4517-ad60-626157b212da",
+    "Text": "(\u2299\u03C9\u2299)",
+    "Tags": [
+      "surprised",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 284
+  },
+  {
+    "Id": "f6d08743-4e3f-4557-922f-6cf73548b8b6",
+    "Text": "\u03A3(\u30CE\u00B0\u25A1\u00B0)\u30CE",
+    "Tags": [
+      "shocked",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 285
+  },
+  {
+    "Id": "fe23f1fa-5ebf-4721-8f6f-86b76cdfcd09",
+    "Text": "(\u4EBA//\u00B4\u2200\u0060//)",
+    "Tags": [
+      "embarrassed",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 286
+  },
+  {
+    "Id": "605ff176-1e64-4cf6-9047-d08f9ab236da",
+    "Text": "(\u2044 \u2044\u003E\u2044 \u25BD \u2044\u003C\u2044 \u2044)",
+    "Tags": [
+      "embarrassed",
+      "blushing",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 287
+  },
+  {
+    "Id": "b19b5566-958c-4013-aac3-29b358f17a63",
+    "Text": "(*\u30CE\u03C9\u30CE)",
+    "Tags": [
+      "embarrassed",
+      "shy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 288
+  },
+  {
+    "Id": "532a90c8-7c18-4c10-b02f-6dc7f03e4615",
+    "Text": "(,,\u003E\u1D17\u003C,,)",
+    "Tags": [
+      "shy",
+      "embarrassed",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 289
+  },
+  {
+    "Id": "f9654dff-8c09-4891-9f01-333afe7e94ef",
+    "Text": "(\u0E51\u2022\uFE4F\u2022)",
+    "Tags": [
+      "shy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 290
+  },
+  {
+    "Id": "58c13f5f-9e30-48a5-ba6a-32b9b9a43e33",
+    "Text": "(\u1D16 \u1D17 \u1D16)\u3002o\u25CB",
+    "Tags": [
+      "sleepy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 291
+  },
+  {
+    "Id": "ea1ba277-939f-4e4f-94f4-afae0d6b0817",
+    "Text": "(-\u03C9-\u3002)",
+    "Tags": [
+      "sleepy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 292
+  },
+  {
+    "Id": "5afceae9-6f6f-4462-98a1-e05f94dceea6",
+    "Text": "(\u0E51\u02D8\u1D17\u02D8\u0E51)zZ",
+    "Tags": [
+      "sleepy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 293
+  },
+  {
+    "Id": "d506c61c-fb7c-4de8-b5d3-e540504eecba",
+    "Text": "(\u1D55_\u1D55)\u3002oO",
+    "Tags": [
+      "sleepy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 294
+  },
+  {
+    "Id": "99852072-3b10-48af-a657-a4f3c6006968",
+    "Text": "(\u3147\u3145\u3147)",
+    "Tags": [
+      "cute",
+      "animal",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 295
+  },
+  {
+    "Id": "842dc54f-b0be-4435-8363-d6435a0aff41",
+    "Text": "\u0295\uFFEB\u1D25\uFFE9\u0294",
+    "Tags": [
+      "bear",
+      "cute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 296
+  },
+  {
+    "Id": "5adce74b-8f4d-42c6-852a-3b98eb5be7c9",
+    "Text": "(=\uFF58\u30A7\uFF58=)",
+    "Tags": [
+      "cat",
+      "sleepy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 297
+  },
+  {
+    "Id": "47109dab-6f93-4e25-9aad-a65bbdb42b10",
+    "Text": "\u1421\u2022\uFECC\u2022\u1421",
+    "Tags": [
+      "dog",
+      "cute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 298
+  },
+  {
+    "Id": "e9344f56-36c9-4112-8a6c-4d204ddd8a2b",
+    "Text": "(=^-\u03C9-^=)",
+    "Tags": [
+      "cat",
+      "cute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 299
+  },
+  {
+    "Id": "f3f82dfb-f835-4717-85d8-8cf47be3935c",
+    "Text": "\u222A\u25D5\u1D25\u25D5\u222A",
+    "Tags": [
+      "dog",
+      "cute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 300
+  },
+  {
+    "Id": "e2e3df11-403d-43d8-94f8-74def120788b",
+    "Text": "(\u25CB\uFF9F\u03B5\uFF9F\u25CB)",
+    "Tags": [
+      "animal",
+      "cute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 301
+  },
+  {
+    "Id": "3fd173d9-617d-446d-ba72-1dd8f5db4ef5",
+    "Text": "(=\u2180\u03C9\u2180=)",
+    "Tags": [
+      "cat",
+      "cute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 302
+  },
+  {
+    "Id": "c1ff1676-9c90-4e3b-a05b-2e88ee3b94ee",
+    "Text": "\u0295\u2299\u1D25\u2299\u0294",
+    "Tags": [
+      "bear",
+      "surprised",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 303
+  },
+  {
+    "Id": "0b6a219a-2422-49e0-8669-ba18f9e944c6",
+    "Text": "\u2282((\u30FB\u25BD\u30FB))\u2283",
+    "Tags": [
+      "animal",
+      "happy",
+      "hug",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 304
+  },
+  {
+    "Id": "681214f9-b32b-4d68-b9ef-46f44f86f2a8",
+    "Text": "(\u25D4\u25E1\u25D4)",
+    "Tags": [
+      "smug",
+      "content",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 305
+  },
+  {
+    "Id": "519e2b0d-e3ff-4527-b055-6ddd2ce4ccfa",
+    "Text": "( \u203E\u0296\u032B\u203E)",
+    "Tags": [
+      "smirk",
+      "mischievous",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 306
+  },
+  {
+    "Id": "53078d8e-215a-48a4-917c-f2b968bb1453",
+    "Text": "\u1559(-_-)\u1557",
+    "Tags": [
+      "smug",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 307
+  },
+  {
+    "Id": "ec28bb85-b9dd-4ac9-a008-6ad35e055a54",
+    "Text": "(\u00AC,,\u00AC)",
+    "Tags": [
+      "smug",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 308
+  },
+  {
+    "Id": "31ab35e7-35ff-4a7e-aea8-aeeb170e4c49",
+    "Text": "(\u0E51\u2022\u0300\u3141\u2022\u0301\u0E51)\u2727",
+    "Tags": [
+      "determined",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 309
+  },
+  {
+    "Id": "2f27078d-6d95-4ba9-a192-a4f701043fda",
+    "Text": "(\u0E51\u2022\u0300.\u2022\u0301)9",
+    "Tags": [
+      "determined",
+      "confident",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 310
+  },
+  {
+    "Id": "cc2c4941-e44f-4098-a6c3-3aa2fa7250aa",
+    "Text": "\u0669(\u02CA\u15DC\u02CB*)\u0648",
+    "Tags": [
+      "determined",
+      "happy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 311
+  },
+  {
+    "Id": "d1711bab-594f-4a17-b1c0-93fd285e9f1b",
+    "Text": "(\u0060\u2022\u03C9\u2022\u00B4)\u309E",
+    "Tags": [
+      "determined",
+      "salute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 312
+  },
+  {
+    "Id": "d4c28edc-b412-4cdc-add0-5db5f22a964c",
+    "Text": "\u0CA0~\u0CA0",
+    "Tags": [
+      "disapproval",
+      "skeptical",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 313
+  },
+  {
+    "Id": "61b09a6f-25a8-47d3-ab5b-c90f128a9049",
+    "Text": "(\u0CA0_\u0CA0)\u51F8",
+    "Tags": [
+      "disapproval",
+      "rude",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 314
+  },
+  {
+    "Id": "071c9f78-1d11-480b-89ac-6ef90cbb9b3a",
+    "Text": "(;\u00AC_\u00AC)",
+    "Tags": [
+      "skeptical",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 315
+  },
+  {
+    "Id": "a879d330-6081-48fe-b74f-bc9f12ac103a",
+    "Text": "(\u02C7\u2296\u02C7)",
+    "Tags": [
+      "pain",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 316
+  },
+  {
+    "Id": "59cbe599-1a39-4f38-ad8f-5263af9a5f07",
+    "Text": "\u30FD(0_0)\u30CE",
+    "Tags": [
+      "scared",
+      "shocked",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 317
+  },
+  {
+    "Id": "2bbcf3b8-201c-41e1-8b23-5bcd62f35ddf",
+    "Text": "(\u30CE\u309C\u30ED\u309C)\u30CE",
+    "Tags": [
+      "scared",
+      "shocked",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 318
+  },
+  {
+    "Id": "693211e6-27b3-46dc-a077-dc8512b9e87f",
+    "Text": "(\u0B87\uFE4F\u0B87\u0060)",
+    "Tags": [
+      "pain",
+      "sad",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 319
+  },
+  {
+    "Id": "2a7b344d-813b-4191-91f8-038a99fd6823",
+    "Text": "\u03A3(=\uFF9F\u03C9\uFF9F=)",
+    "Tags": [
+      "scared",
+      "surprised",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 320
+  },
+  {
+    "Id": "1ddc281a-5f65-4169-a6da-cab9a4c06e12",
+    "Text": "\u266A\u250F(\u30FBo\uFF65)\u251B\u266A",
+    "Tags": [
+      "dance",
+      "music",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 321
+  },
+  {
+    "Id": "6f3a3178-9a8b-4d9b-abba-a35081abfaf9",
+    "Text": "(\u2229\u00B4\u2200\u0060)\u2229",
+    "Tags": [
+      "happy",
+      "celebrate",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 322
+  },
+  {
+    "Id": "e29a191d-9d3f-4ff6-b424-a726e6ca7bf7",
+    "Text": "\u30FD(\u2022\u203F\u2022)\u30CE",
+    "Tags": [
+      "happy",
+      "celebrate",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 323
+  },
+  {
+    "Id": "87abf6e7-3bc1-4c6e-b9ff-1eafe399c32b",
+    "Text": "(\u15D2\u15E8\u15D5)",
+    "Tags": [
+      "pleading",
+      "hopeful",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 324
+  },
+  {
+    "Id": "8ea93c80-2603-475b-ad52-ce6be765660f",
+    "Text": "(\u00B4 \u03C9 \uFF40\u0665)",
+    "Tags": [
+      "pleading",
+      "hopeful",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 325
+  },
+  {
+    "Id": "f2488f0e-7c99-413a-bfe8-1ac94133c8dd",
+    "Text": "(\u0E51\u00F3\uFE4F\u00F2\u0E51)",
+    "Tags": [
+      "pleading",
+      "sad",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 326
+  },
+  {
+    "Id": "472cbb48-0e6c-4035-934c-fcd21eddd0dd",
+    "Text": "\u1555( \u1416 )\u1557",
+    "Tags": [
+      "happy",
+      "playful",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 327
+  },
+  {
+    "Id": "afd1e196-7a3a-4f2b-8cc7-7078cf187cc4",
+    "Text": "(\u00F3\uFE4F\u00F2\u3002)",
+    "Tags": [
+      "worried",
+      "sad",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 328
+  },
+  {
+    "Id": "20df7f75-dc2a-4fd5-a5e0-c4d8982b0836",
+    "Text": "\u1566(-_-)\u1564",
+    "Tags": [
+      "flexing",
+      "tired",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 329
+  },
+  {
+    "Id": "fd5abf6b-0c16-4aa0-918c-6a3ed9c25a84",
+    "Text": "(\uFF89\uFF9F0\uFF9F)\uFF89~",
+    "Tags": [
+      "excited",
+      "celebrate",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 330
+  },
+  {
+    "Id": "361fc949-bbea-40ca-95a7-df3ce9bc7c69",
+    "Text": "(\u2013_\u2013)",
+    "Tags": [
+      "bored",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 331
+  },
+  {
+    "Id": "ff476a40-1ad5-45fe-b4db-1defdd033d9a",
+    "Text": "(\u0E51\u00AF\u03C9\u00AF\u0E51)",
+    "Tags": [
+      "bored",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 332
+  },
+  {
+    "Id": "69e847b7-06b9-48bc-862b-54d33b199696",
+    "Text": "( \u02D9-\u02D9 )",
+    "Tags": [
+      "bored",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 333
+  },
+  {
+    "Id": "225bd20d-f07c-4fb6-b4a6-6e64a034ed65",
+    "Text": "(\u00AC_\u00AC)\uFF89",
+    "Tags": [
+      "bored",
+      "dismissive",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 334
+  },
+  {
+    "Id": "81a696fc-bff7-4565-b7fa-44cb0c8724bc",
+    "Text": "(\uFF89\u0CA0_\u0CA0)\uFF89",
+    "Tags": [
+      "annoyed",
+      "dismissive",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 335
+  },
+  {
+    "Id": "f1681d6a-d3e2-4863-992d-c4a80b6293f7",
+    "Text": "(\u30CE_\u30FD)",
+    "Tags": [
+      "nervous",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 336
+  },
+  {
+    "Id": "d0b1554d-40d2-434c-b406-e717bf0e9ad7",
+    "Text": "(\u25DE\u2038\u25DF)",
+    "Tags": [
+      "nervous",
+      "worried",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 337
+  },
+  {
+    "Id": "14988673-075c-49b0-9785-da69e920a8b5",
+    "Text": "(\u1D52\u0334\u0336\u0337\u0325\u0301\u1D52\u0334\u0336\u0337\u0323\u0325\u0300)",
+    "Tags": [
+      "nervous",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 338
+  },
+  {
+    "Id": "cc0cae30-a52c-4f8c-a054-579e153e9b4a",
+    "Text": "(\u25CD\u2022\u1D17\u2022\u25CD)\u309E",
+    "Tags": [
+      "nervous",
+      "salute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 339
+  },
+  {
+    "Id": "6f894d4c-ce83-4136-b022-1d19c0f137dc",
+    "Text": "(\u0E07\u0E51\u2022\u0300\u03C9\u2022\u0301)\u0E07",
+    "Tags": [
+      "proud",
+      "determined",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 340
+  },
+  {
+    "Id": "199dc2ea-4461-4f37-8b1d-7923932572fc",
+    "Text": "(\u0E51\u2022\u0300\u3142\u2022\u0301)\u0E07",
+    "Tags": [
+      "proud",
+      "confident",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 341
+  },
+  {
+    "Id": "b11cf49e-fd49-4b3a-a960-e7484a886b3d",
+    "Text": "\u30FD(\u00B4\u25BD\u0060)/\u266A",
+    "Tags": [
+      "proud",
+      "happy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 342
+  },
+  {
+    "Id": "75e926ff-c279-45c5-b099-a0c2c74f9bb8",
+    "Text": "(\uFF61\u2022\u0300\u1D17-)\u2727",
+    "Tags": [
+      "proud",
+      "wink",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 343
+  },
+  {
+    "Id": "748ae85e-b70f-4815-b611-270571bfba67",
+    "Text": "( \u2605 \u03C9 \u2605)",
+    "Tags": [
+      "proud",
+      "excited",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 344
+  },
+  {
+    "Id": "02c67f78-bd6d-4f08-9c4a-995705e23286",
+    "Text": "(\u2299_\u2299;)",
+    "Tags": [
+      "curious",
+      "surprised",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 345
+  },
+  {
+    "Id": "dfd95fe8-d076-492d-9da5-0262216a6460",
+    "Text": "(\u30FB\u03C9\u30FB)\u30CE?",
+    "Tags": [
+      "curious",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 346
+  },
+  {
+    "Id": "6d72e61d-9f14-4bbd-abe8-bca3b420f495",
+    "Text": "(\u0E4F_\u0E4F)",
+    "Tags": [
+      "curious",
+      "surprised",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 347
+  },
+  {
+    "Id": "d060b3c7-9850-44fa-a7b9-a2889231be4d",
+    "Text": "( \u2688 \u1D25 \u2688 )",
+    "Tags": [
+      "curious",
+      "animal",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 348
+  },
+  {
+    "Id": "b961b93d-664b-46fc-892a-8d0d56e2bcf9",
+    "Text": "(\u00AC\u203F\u00AC)\u309E",
+    "Tags": [
+      "sneaky",
+      "mischievous",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 349
+  },
+  {
+    "Id": "db70321b-8871-486f-8382-848074c6c7b4",
+    "Text": "(\u3065\u02D8\u03C9\u02D8)\u3065",
+    "Tags": [
+      "sneaky",
+      "hug",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 350
+  },
+  {
+    "Id": "7df608de-90c6-40b5-bb8a-a64aa06caf09",
+    "Text": "(\u300D\u00B0\u30ED\u00B0)\u300D",
+    "Tags": [
+      "sneaky",
+      "shocked",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 351
+  },
+  {
+    "Id": "4ee8c4e4-a6fb-428d-a83f-aa791bd845b4",
+    "Text": "( \u02D9\u1D55\u02D9 )\u30CE",
+    "Tags": [
+      "teasing",
+      "greeting",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 352
+  },
+  {
+    "Id": "1d313606-bf72-4595-80ee-361debd4c96e",
+    "Text": "(\u0E51\u02D8\u3142\u02D8)\u30CE\u2661",
+    "Tags": [
+      "teasing",
+      "love",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 353
+  },
+  {
+    "Id": "bab6b018-f051-4527-a8fa-2907d438d6d6",
+    "Text": "(\u00AC\u1D25\u00AC)",
+    "Tags": [
+      "teasing",
+      "animal",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 354
+  },
+  {
+    "Id": "8ffc6c63-7fe6-4303-9aa9-6c1c3857aebe",
+    "Text": "(\u00B4_\u309D\u0060)",
+    "Tags": [
+      "concerned",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 355
+  },
+  {
+    "Id": "399f6b06-f307-4f2b-a35e-56515f38de50",
+    "Text": "(\u30FB_\u30FB; )\uFF65\uFF65\uFF65",
+    "Tags": [
+      "concerned",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 356
+  },
+  {
+    "Id": "14811f94-08b0-4465-b17d-f928e06e6cfc",
+    "Text": "(\u00B4\u25B3\u0060)",
+    "Tags": [
+      "concerned",
+      "worried",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 357
+  },
+  {
+    "Id": "b8a993e6-3d7c-4708-a773-a0521c686ba9",
+    "Text": "(\u00AF\u03C9\u00AF)",
+    "Tags": [
+      "relieved",
+      "content",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 358
+  },
+  {
+    "Id": "10e7f62b-848a-4436-9575-23246408db54",
+    "Text": "( \u02CA\u1D55\u02CB )",
+    "Tags": [
+      "relieved",
+      "content",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 359
+  },
+  {
+    "Id": "6e1ecf72-4c35-4271-adb8-dd01cb1a7cb5",
+    "Text": "(\u2283\u203F\u2282)",
+    "Tags": [
+      "relieved",
+      "happy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 360
+  },
+  {
+    "Id": "0d711d15-53b0-4efe-9ffe-b58dacf54265",
+    "Text": "(\u22CB\u2582\u22CC)",
+    "Tags": [
+      "disgusted",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 361
+  },
+  {
+    "Id": "f504f3a7-ebf7-4515-adf5-3409433c7e9b",
+    "Text": "(\u003E\u10DA)",
+    "Tags": [
+      "disgusted",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 362
+  },
+  {
+    "Id": "3354c85b-d703-42a9-9d35-c3e00ab79b1f",
+    "Text": "(\u00AC\u3001\u00AC)",
+    "Tags": [
+      "disgusted",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 363
+  },
+  {
+    "Id": "65ff0e9f-fbe8-449c-bbd1-88791a992390",
+    "Text": "(\u00B4\u03C9\u0060)\u266A",
+    "Tags": [
+      "singing",
+      "happy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 364
+  },
+  {
+    "Id": "49e39129-4d0f-4e4c-ab0b-b4bc061aba51",
+    "Text": "(\u30CE\u00B0 \u30EE\u00B0)\u30CE*:\uFF65\uFF9F\u2727",
+    "Tags": [
+      "singing",
+      "celebrate",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 365
+  },
+  {
+    "Id": "91bab716-0e04-42ca-8ca2-18b9ba4a8400",
+    "Text": "\u266C\u266A(\u00B0\u03B5\u00B0 )",
+    "Tags": [
+      "singing",
+      "music",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 366
+  },
+  {
+    "Id": "370fcf0a-96d9-421a-82b4-b1ad746bb78f",
+    "Text": "( \u30FB_\u30FB)\u30CE\u2312\u25CF~*",
+    "Tags": [
+      "singing",
+      "music",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 367
+  },
+  {
+    "Id": "71982c32-f998-4aec-b08c-824ca604c32e",
+    "Text": "(\uFF61\u2022\u02C7\u2038\u02C7\u2022\uFF61)",
+    "Tags": [
+      "thinking",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 368
+  },
+  {
+    "Id": "4303de6c-d01d-4953-a1a6-2d593856eed3",
+    "Text": "( \u30FB\u30FB)\u03C3",
+    "Tags": [
+      "thinking",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 369
+  },
+  {
+    "Id": "88bf53d0-5c80-49bc-996b-04c32b24cf7a",
+    "Text": "(\u00AC\u2026\u00AC)",
+    "Tags": [
+      "thinking",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 370
+  },
+  {
+    "Id": "cae707d9-b1ac-4000-a9f4-d383225dedc7",
+    "Text": "\u30FE(\u2267\u25BD\u2266)\u30CE",
+    "Tags": [
+      "cheering",
+      "excited",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 371
+  },
+  {
+    "Id": "44bba5b1-aa92-4429-b7f2-f925a1c4b3db",
+    "Text": "\\(\u2022\u1D17\u2022)/",
+    "Tags": [
+      "cheering",
+      "celebrate",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 372
+  },
+  {
+    "Id": "9c3c708f-a644-4d13-b5a6-f72926747eb5",
+    "Text": "o(^^o)",
+    "Tags": [
+      "cheering",
+      "happy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 373
+  },
+  {
+    "Id": "d4a5dda3-bda8-4784-bd3f-1162ef65a33d",
+    "Text": "(\u30CE\u30FB\u1D17\u30FB)\u30CE",
+    "Tags": [
+      "waving",
+      "goodbye",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 374
+  },
+  {
+    "Id": "d1f546f6-4921-472e-8b61-40c1b441c063",
+    "Text": "(\u30CE*\u00B0\u25BD\u00B0*)",
+    "Tags": [
+      "waving",
+      "greeting",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 375
+  },
+  {
+    "Id": "c022f09e-eb9a-47f9-a2e5-02f5ab95d727",
+    "Text": "( \u00B4 \u25BF \u0060 )\u30CE\u309B",
+    "Tags": [
+      "waving",
+      "goodbye",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 376
+  },
+  {
+    "Id": "99a0d34d-d57c-4702-9b1f-1be580f34134",
+    "Text": "(=\u03C9=;)",
+    "Tags": [
+      "sick",
+      "unwell",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 377
+  },
+  {
+    "Id": "54f100c5-ce58-4f35-a052-5d39c1f9fe5e",
+    "Text": "(\u00D7\uFE4F\u00D7;)",
+    "Tags": [
+      "sick",
+      "dizzy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 378
+  },
+  {
+    "Id": "061c10b4-d45a-4117-a82c-49bdee16dfda",
+    "Text": "(\u2609_\u2609)",
+    "Tags": [
+      "sick",
+      "dizzy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 379
+  },
+  {
+    "Id": "1597315e-23be-4e3e-b1eb-0756867f6b29",
+    "Text": "(\u00B4\u0298 \u203F \u0298\u0060)",
+    "Tags": [
+      "goofy",
+      "silly",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 380
+  },
+  {
+    "Id": "f2e5c7a9-b08b-4eec-9469-294e4245e813",
+    "Text": "(\u0E51\u02C3\u0301\uA1F4\u02C2\u0300\u0E51)",
+    "Tags": [
+      "cold",
+      "freezing",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 381
+  },
+  {
+    "Id": "e74ca5f8-a397-4b74-a9fd-300a4582bcca",
+    "Text": "(;\u00B4\u0414\u0060)",
+    "Tags": [
+      "hot",
+      "sweating",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 382
+  },
+  {
+    "Id": "09608b0c-65f0-4960-8c1b-d12a5042f91c",
+    "Text": "\u03C6(\uFF0E\uFF0E)",
+    "Tags": [
+      "studying",
+      "writing",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 383
+  },
+  {
+    "Id": "ec3a4158-cf08-4e2d-b1e4-8335ed8b3f28",
+    "Text": "(-_-)\u309E",
+    "Tags": [
+      "studying",
+      "tired",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 384
+  },
+  {
+    "Id": "a79f39ae-e6ed-4832-a68f-d11e26ec541e",
+    "Text": "(\u4EBA-\u03C9-)",
+    "Tags": [
+      "praying",
+      "hopeful",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 385
+  },
+  {
+    "Id": "a3b1f67d-2e4b-42e7-ae16-1e7fc25c295b",
+    "Text": "\u1555(\u00B4 \u25BD \u0060 )\u1557",
+    "Tags": [
+      "high-five",
+      "happy",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 386
+  },
+  {
+    "Id": "7335bed8-f306-4cb7-8df5-40000c499eb1",
+    "Text": "(\u0E51\u2022\u0300\u1D17\u2022\u0301)\uFF89\u2727",
+    "Tags": [
+      "high-five",
+      "excited",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 387
+  },
+  {
+    "Id": "81d702e6-9fd8-4c95-a1c2-6016ab7a6d7c",
+    "Text": "(\u2283\u3002\u2022\u0301\u203F\u2022\u0300\u3002)\u2283",
+    "Tags": [
+      "fist bump",
+      "hug",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 388
+  },
+  {
+    "Id": "7ec62f41-1bd8-4319-9ee5-2d22bf3dc919",
+    "Text": "(\uFF89*\u00B0\u25BD\u00B0*)\uFF89",
+    "Tags": [
+      "playful",
+      "excited",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 389
+  },
+  {
+    "Id": "76acd5c7-de5d-4936-91d4-db7133e1bf0e",
+    "Text": "(\u0E51\u25D5\u3141\u25D5\u0E51)",
+    "Tags": [
+      "laughing",
+      "shocked",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 390
+  },
+  {
+    "Id": "0e7079f2-5bd9-481c-83cd-7dafc8a5d2f2",
+    "Text": "\uFF77\uFF80\u2501\u2501\u2501(\uFF9F\u2200\uFF9F)\u2501\u2501\u2501!!",
+    "Tags": [
+      "excited",
+      "celebrate",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 391
+  },
+  {
+    "Id": "d20150b6-a017-4415-a1f1-d07ab6424b4b",
+    "Text": "(\u003E\u8278\u003C)",
+    "Tags": [
+      "laughing",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 392
+  },
+  {
+    "Id": "d6b1ae48-0add-4961-ae44-138e0c6dd716",
+    "Text": "( \uFF9F\u0434\uFF9F)\uFF71\uFF6F",
+    "Tags": [
+      "shocked",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 393
+  },
+  {
+    "Id": "7f2d9157-4535-48ce-bd30-a4492f3fa936",
+    "Text": "(\u00AC\u1D17\u00AC)",
+    "Tags": [
+      "evil",
+      "smirk",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 394
+  },
+  {
+    "Id": "d9e9f803-b290-4ca4-81e7-c40106f6e6c0",
+    "Text": "\u03C8(\uFF40\u2207\u00B4)\u03C8",
+    "Tags": [
+      "evil",
+      "mischievous",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 395
+  },
+  {
+    "Id": "6537c363-2f52-429b-aa4e-394a94a176d3",
+    "Text": "( \u0E51\u00B4\u2022.\u2022\u0060\u0E51)",
+    "Tags": [
+      "shy",
+      "soft",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 396
+  },
+  {
+    "Id": "2a77df3a-c395-4386-a748-2ee48ce47056",
+    "Text": "\u30FD(\u00B0\u25A1\u00B0)\u30CE",
+    "Tags": [
+      "scared",
+      "shocked",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 397
+  },
+  {
+    "Id": "60af69a2-836f-48ce-baca-4133a3dfbbfc",
+    "Text": "\u25BC\u30FB\u1D25\u30FB\u25BC",
+    "Tags": [
+      "robot",
+      "alien",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 398
+  },
+  {
+    "Id": "be192c08-c159-4060-ba74-26ea466b85c4",
+    "Text": "\u30FE(\u2605\u03C9\u2605)",
+    "Tags": [
+      "star-struck",
+      "excited",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 399
+  },
+  {
+    "Id": "312fc90a-19af-4f32-a2ce-39fd6d213e20",
+    "Text": "(\u2606\u03C9\u2606\u273F)",
+    "Tags": [
+      "star-struck",
+      "cute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 400
+  },
+  {
+    "Id": "cb0fe7e4-f392-4f2d-8a26-ed0344b250c6",
+    "Text": "(\u2299\u2582\u2299)",
+    "Tags": [
+      "dizzy",
+      "surprised",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 401
+  },
+  {
+    "Id": "cf2f38c9-9848-4d59-9502-926d6c7069ed",
+    "Text": "( \u02D8\u1D55\u02D8 )",
+    "Tags": [
+      "content",
+      "soft",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 402
+  },
+  {
+    "Id": "a60fdd6c-99da-4f06-9329-fa4a48971f7d",
+    "Text": "(\u204E\u02C3\u11BA\u02C2)",
+    "Tags": [
+      "shy",
+      "cute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 403
+  },
+  {
+    "Id": "bc7527a2-2b4b-4fb1-9a2e-001608629978",
+    "Text": "( \u1D43\u203F\u1D43 )",
+    "Tags": [
+      "playful",
+      "cute",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 404
+  },
+  {
+    "Id": "716e097a-01e3-4247-b105-535d1e760ac7",
+    "Text": "(\u30CE\u00B0\u03BF\u00B0)\u30CE",
+    "Tags": [
+      "shocked",
+      "excited",
+      "unicode"
+    ],
+    "IsFavorite": false,
+    "SortOrder": 405
+  },
+  {
+    "Id": "d4f8e7a1-1a2b-4c3d-8e5f-6a7b8c9d0e1f",
+    "Text": "(¬_¬)σ",
+    "Tags": ["jealous", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 406
+  },
+  {
+    "Id": "b2c3d4e5-2b3c-4d5e-9f6a-7b8c9d0e1f2a",
+    "Text": "( ˘⌣˘)σ",
+    "Tags": ["jealous", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 407
+  },
+  {
+    "Id": "c3d4e5f6-3c4d-4e5f-af7b-8c9d0e1f2a3b",
+    "Text": "(´-ω-`)σ",
+    "Tags": ["jealous", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 408
+  },
+  {
+    "Id": "d4e5f6a7-4d5e-4f6a-b08c-9d0e1f2a3b4c",
+    "Text": "(⩿_⩾)",
+    "Tags": ["grumpy", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 409
+  },
+  {
+    "Id": "e5f6a7b8-5e6f-4a7b-c19d-0e1f2a3b4c5d",
+    "Text": "(ಠ皿ಠ)",
+    "Tags": ["grumpy", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 410
+  },
+  {
+    "Id": "f6a7b8c9-6f7a-4b8c-d2ae-1f2a3b4c5d6e",
+    "Text": "(¬^¬)",
+    "Tags": ["grumpy", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 411
+  },
+  {
+    "Id": "a7b8c9d0-7a8b-4c9d-e3bf-2a3b4c5d6e7f",
+    "Text": "( `Д´)9",
+    "Tags": ["grumpy", "angry", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 412
+  },
+  {
+    "Id": "b8c9d0e1-8b9c-4dae-f4c0-3b4c5d6e7f8a",
+    "Text": "(｡•ᴗ•｡)♡",
+    "Tags": ["flirty", "love", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 413
+  },
+  {
+    "Id": "c9d0e1f2-9cad-4ebf-a5d1-4c5d6e7f8a9b",
+    "Text": "( ˘ ³˘)ノ♡",
+    "Tags": ["flirty", "kiss", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 414
+  },
+  {
+    "Id": "d0e1f2a3-adbe-4fca-b6e2-5d6e7f8a9b0c",
+    "Text": "(¬‿¬)~♡",
+    "Tags": ["flirty", "wink", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 415
+  },
+  {
+    "Id": "e1f2a3b4-bec3-40db-c7f3-6e7f8a9b0c1d",
+    "Text": "(￢ᴗ￢)",
+    "Tags": ["sarcastic", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 416
+  },
+  {
+    "Id": "f2a3b4c5-cfd4-41ec-d804-7f8a9b0c1d2e",
+    "Text": "(¬_¬‶)ノ",
+    "Tags": ["sarcastic", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 417
+  },
+  {
+    "Id": "a3b4c5d6-d0e5-42fd-e915-8a9b0c1d2e3f",
+    "Text": "( ˙⌣˙)~",
+    "Tags": ["sarcastic", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 418
+  },
+  {
+    "Id": "b4c5d6e7-e1f6-4300-fa26-9b0c1d2e3f4a",
+    "Text": "(・・;)ゞ",
+    "Tags": ["awkward", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 419
+  },
+  {
+    "Id": "c5d6e7f8-f207-4111-0b37-0c1d2e3f4a5b",
+    "Text": "(￣▽￣;)ゞ",
+    "Tags": ["awkward", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 420
+  },
+  {
+    "Id": "d6e7f8a9-0318-4222-1c48-1d2e3f4a5b6c",
+    "Text": "(・_・;)ノ゛",
+    "Tags": ["awkward", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 421
+  },
+  {
+    "Id": "e7f8a9b0-1429-4333-2d59-2e3f4a5b6c7d",
+    "Text": "(=ω=)ノ",
+    "Tags": ["exhausted", "tired", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 422
+  },
+  {
+    "Id": "f8a9b0c1-253a-4444-3e6a-3f4a5b6c7d8e",
+    "Text": "(´-ω-)ノ゙",
+    "Tags": ["exhausted", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 423
+  },
+  {
+    "Id": "a9b0c1d2-364b-4555-4f7b-4a5b6c7d8e9f",
+    "Text": "(๑˘⌣˘๑)",
+    "Tags": ["content", "relaxed", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 424
+  },
+  {
+    "Id": "b0c1d2e3-475c-4666-5a8c-5b6c7d8e9f0a",
+    "Text": "ᕦ(ᐖ)ᕥ",
+    "Tags": ["victorious", "confident", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 425
+  },
+  {
+    "Id": "c1d2e3f4-586d-4777-6b9d-6c7d8e9f0a1b",
+    "Text": "(๑✧∀✧๑)",
+    "Tags": ["victorious", "excited", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 426
+  },
+  {
+    "Id": "d2e3f4a5-697e-4888-7cae-7d8e9f0a1b2c",
+    "Text": "ヽ(°〇°)人(°〇°)ノ",
+    "Tags": ["victorious", "celebrate", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 427
+  },
+  {
+    "Id": "e3f4a5b6-7a8f-4999-8dbf-8e9f0a1b2c3d",
+    "Text": "(๑•̀ω•́)ノ✧",
+    "Tags": ["victorious", "determined", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 428
+  },
+  {
+    "Id": "f4a5b6c7-8b90-4aaa-9ec0-9f0a1b2c3d4e",
+    "Text": "(._.)。゜",
+    "Tags": ["defeated", "sad", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 429
+  },
+  {
+    "Id": "a5b6c7d8-9ca1-4bbb-afd1-0a1b2c3d4e5f",
+    "Text": "( ˘•ω•˘ )",
+    "Tags": ["defeated", "sad", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 430
+  },
+  {
+    "Id": "b6c7d8e9-adb2-4ccc-b0e2-1b2c3d4e5f6a",
+    "Text": "(ᴖ˷ᴖ๑)",
+    "Tags": ["defeated", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 431
+  },
+  {
+    "Id": "c7d8e9f0-bec3-4ddd-c1f3-2c3d4e5f6a7b",
+    "Text": "(>ヘ<)",
+    "Tags": ["sick", "discomfort", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 432
+  },
+  {
+    "Id": "d8e9f0a1-cfd4-4eee-d204-3d4e5f6a7b8c",
+    "Text": "(´ヘ`)ハ…",
+    "Tags": ["sick", "tired", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 433
+  },
+  {
+    "Id": "e9f0a1b2-d0e5-4fff-e315-4e5f6a7b8c9d",
+    "Text": "(´〜｀*)ふぁ…",
+    "Tags": ["yawning", "sleepy", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 434
+  },
+  {
+    "Id": "f0a1b2c3-e1f6-4000-f426-5f6a7b8c9d0e",
+    "Text": "(‐^▽^‐)",
+    "Tags": ["happy", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 435
+  },
+  {
+    "Id": "a1b2c3d4-f207-4111-0537-6a7b8c9d0e1f",
+    "Text": "( ˙ ˙ )",
+    "Tags": ["deadpan", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 436
+  },
+  {
+    "Id": "b2c3d4e5-0318-4222-1648-7b8c9d0e1f2a",
+    "Text": "(._.)ノ",
+    "Tags": ["deadpan", "greeting", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 437
+  },
+  {
+    "Id": "c3d4e5f6-1429-4333-2759-8c9d0e1f2a3b",
+    "Text": "( ᴜ ﹏ ᴜ )",
+    "Tags": ["deadpan", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 438
+  },
+  {
+    "Id": "d4e5f6a7-253a-4444-386a-9d0e1f2a3b4c",
+    "Text": "(｡ᵕ﹏ᵕ｡)",
+    "Tags": ["heartbroken", "sad", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 439
+  },
+  {
+    "Id": "e5f6a7b8-364b-4555-497b-0e1f2a3b4c5d",
+    "Text": "(´;ω;`)♡",
+    "Tags": ["heartbroken", "crying", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 440
+  },
+  {
+    "Id": "f6a7b8c9-475c-4666-5a8c-1f2a3b4c5d6e",
+    "Text": "。゜(´しωし｀)゜。",
+    "Tags": ["heartbroken", "crying", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 441
+  },
+  {
+    "Id": "a7b8c9d0-586d-4777-6b9d-2a3b4c5d6e7f",
+    "Text": "(≧ω≦)b",
+    "Tags": ["giggling", "happy", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 442
+  },
+  {
+    "Id": "b8c9d0e1-697e-4888-7cae-3b4c5d6e7f8a",
+    "Text": "(´ ▽`).。o○",
+    "Tags": ["giggling", "happy", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 443
+  },
+  {
+    "Id": "c9d0e1f2-7a8f-4999-8dbf-4c5d6e7f8a9b",
+    "Text": "ᕕ(⌐■_■)ᕗ",
+    "Tags": ["giggling", "cool", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 444
+  },
+  {
+    "Id": "d0e1f2a3-8b90-4aaa-9ec0-5d6e7f8a9b0c",
+    "Text": "(ʘ ʘ)ノ",
+    "Tags": ["gasping", "shocked", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 445
+  },
+  {
+    "Id": "e1f2a3b4-9ca1-4bbb-afd1-6e7f8a9b0c1d",
+    "Text": "(ﾟдﾟ;)",
+    "Tags": ["gasping", "shocked", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 446
+  },
+  {
+    "Id": "f2a3b4c5-adb2-4ccc-b0e2-7f8a9b0c1d2e",
+    "Text": "(っ˘ω˘)♪",
+    "Tags": ["whistling", "music", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 447
+  },
+  {
+    "Id": "a3b4c5d6-bec3-4ddd-c1f3-8a9b0c1d2e3f",
+    "Text": "u(•̀ᴗ•́)フ",
+    "Tags": ["whistling", "happy", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 448
+  },
+  {
+    "Id": "b4c5d6e7-cfd4-4eee-d204-9b0c1d2e3f4a",
+    "Text": "(っ˘ڡ˘っ)",
+    "Tags": ["eating", "yum", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 449
+  },
+  {
+    "Id": "c5d6e7f8-d0e5-4fff-e315-0c1d2e3f4a5b",
+    "Text": "(๑˘ᗜ˘)っ",
+    "Tags": ["eating", "content", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 450
+  },
+  {
+    "Id": "d6e7f8a9-e1f6-4000-f426-1d2e3f4a5b6c",
+    "Text": "(◕。◕)",
+    "Tags": ["unimpressed", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 451
+  },
+  {
+    "Id": "e7f8a9b0-f207-4111-0537-2e3f4a5b6c7d",
+    "Text": "( ఠ ~ ఠ)",
+    "Tags": ["unimpressed", "skeptical", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 452
+  },
+  {
+    "Id": "f8a9b0c1-0318-4222-1648-3f4a5b6c7d8e",
+    "Text": "(¬،¬)",
+    "Tags": ["unimpressed", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 453
+  },
+  {
+    "Id": "a9b0c1d2-1429-4333-2759-4a5b6c7d8e9f",
+    "Text": "(¯―¯٥)",
+    "Tags": ["daydreaming", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 454
+  },
+  {
+    "Id": "b0c1d2e3-253a-4444-386a-5b6c7d8e9f0a",
+    "Text": "( ˘ ˘)~",
+    "Tags": ["daydreaming", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 455
+  },
+  {
+    "Id": "c1d2e3f4-364b-4555-497b-6c7d8e9f0a1b",
+    "Text": "(￢‿￢)✧",
+    "Tags": ["sassy", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 456
+  },
+  {
+    "Id": "d2e3f4a5-475c-4666-5a8c-7d8e9f0a1b2c",
+    "Text": "ᕕ(ಠ‿ಠ)ᕗ",
+    "Tags": ["sassy", "smug", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 457
+  },
+  {
+    "Id": "e3f4a5b6-586d-4777-6b9d-8e9f0a1b2c3d",
+    "Text": "(`ヘ´)",
+    "Tags": ["grumbling", "angry", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 458
+  },
+  {
+    "Id": "f4a5b6c7-697e-4888-7cae-9f0a1b2c3d4e",
+    "Text": "(´～`)",
+    "Tags": ["grumbling", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 459
+  },
+  {
+    "Id": "a5b6c7d8-7a8f-4999-8dbf-0a1b2c3d4e5f",
+    "Text": "Σ(ノ`Д´)ノ",
+    "Tags": ["startled", "shocked", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 460
+  },
+  {
+    "Id": "b6c7d8e9-8b90-4aaa-9ec0-1b2c3d4e5f6a",
+    "Text": "(ﾉД`)",
+    "Tags": ["startled", "shocked", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 461
+  },
+  {
+    "Id": "c7d8e9f0-9ca1-4bbb-afd1-2c3d4e5f6a7b",
+    "Text": "(҂◔ᴥ◔)",
+    "Tags": ["peeking", "animal", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 462
+  },
+  {
+    "Id": "d8e9f0a1-adb2-4ccc-b0e2-3d4e5f6a7b8c",
+    "Text": "~(=^‥^)ノ",
+    "Tags": ["flying", "cute", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 463
+  },
+  {
+    "Id": "e9f0a1b2-bec3-4ddd-c1f3-4e5f6a7b8c9d",
+    "Text": "(☆-ω-)ﾉ",
+    "Tags": ["floating", "happy", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 464
+  },
+  {
+    "Id": "f0a1b2c3-cfd4-4eee-d204-5f6a7b8c9d0e",
+    "Text": "(ﾉ´ヮ`)ﾉ*: ･ﾟ✧",
+    "Tags": ["magical", "excited", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 465
+  },
+  {
+    "Id": "a1b2c3d4-d0e5-4fff-e315-6a7b8c9d0e1f",
+    "Text": "✩°。⋆⸜(ू｡•ω•｡)⸝⋆°✩",
+    "Tags": ["magical", "cute", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 466
+  },
+  {
+    "Id": "b2c3d4e5-e1f6-4000-f426-7b8c9d0e1f2a",
+    "Text": "☆*:.。. o(≧▽≦)o .。.:*☆",
+    "Tags": ["magical", "celebrate", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 467
+  },
+  {
+    "Id": "c3d4e5f6-f207-4111-0537-8c9d0e1f2a3b",
+    "Text": "(~_~;)ゞ",
+    "Tags": ["tipsy", "dizzy", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 468
+  },
+  {
+    "Id": "d4e5f6a7-0318-4222-1648-9d0e1f2a3b4c",
+    "Text": "(๑✿ᗜ✿๑)ノ~",
+    "Tags": ["silly", "cute", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 469
+  },
+  {
+    "Id": "e5f6a7b8-1429-4333-2759-0e1f2a3b4c5d",
+    "Text": "(◔.̮◔)",
+    "Tags": ["geeky", "silly", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 470
+  },
+  {
+    "Id": "f6a7b8c9-253a-4444-386a-1f2a3b4c5d6e",
+    "Text": "( ﾉ•ω•)ノ",
+    "Tags": ["cheeky", "playful", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 471
+  },
+  {
+    "Id": "a7b8c9d0-364b-4555-497b-2a3b4c5d6e7f",
+    "Text": "\\(^▽^)/パチパチ",
+    "Tags": ["applauding", "celebrate", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 472
+  },
+  {
+    "Id": "b8c9d0e1-475c-4666-5a8c-3b4c5d6e7f8a",
+    "Text": "(o゜▽゜)o☆",
+    "Tags": ["applauding", "excited", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 473
+  },
+  {
+    "Id": "c9d0e1f2-586d-4777-6b9d-4c5d6e7f8a9b",
+    "Text": "(♡°⌣°♡)",
+    "Tags": ["love", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 474
+  },
+  {
+    "Id": "d0e1f2a3-697e-4888-7cae-5d6e7f8a9b0c",
+    "Text": "(❤ᴗ❤)",
+    "Tags": ["love", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 475
+  },
+  {
+    "Id": "e1f2a3b4-7a8f-4999-8dbf-6e7f8a9b0c1d",
+    "Text": "(,,•́ . •̀,,)",
+    "Tags": ["puppy eyes", "hopeful", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 476
+  },
+  {
+    "Id": "f2a3b4c5-8b90-4aaa-9ec0-7f8a9b0c1d2e",
+    "Text": "(◍•ᴗ•◍)?",
+    "Tags": ["pleading", "hopeful", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 477
+  },
+  {
+    "Id": "a3b4c5d6-9ca1-4bbb-afd1-8a9b0c1d2e3f",
+    "Text": "ｷｪｪｪｪｪｪ(ﾟﾛﾟ；)ｪｪｪｪｪｪ!!",
+    "Tags": ["battle cry", "shocked", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 478
+  },
+  {
+    "Id": "b4c5d6e7-adb2-4ccc-b0e2-9b0c1d2e3f4a",
+    "Text": "(ノ`⊿´)ノ",
+    "Tags": ["determined", "angry", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 479
+  },
+  {
+    "Id": "c5d6e7f8-bec3-4ddd-c1f3-0c1d2e3f4a5b",
+    "Text": "٩(ˉ▽ˉ゛)۶",
+    "Tags": ["determined", "confident", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 480
+  },
+  {
+    "Id": "bc448495-2eda-4b6a-b200-ba2049f0bdb3",
+    "Text": "(๑•̀ㅂ•́)و✧",
+    "Tags": ["confident", "strut", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 481
+  },
+  {
+    "Id": "66b8cb3f-cae8-43d6-9dab-6e7b7af86e5f",
+    "Text": "ᕙ(•̀ᗜ•́)ᕗ",
+    "Tags": ["confident", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 482
+  },
+  {
+    "Id": "10ad4493-9f7d-4282-a3fe-657e57b338dd",
+    "Text": "( •̀ ω •́ )✧",
+    "Tags": ["confident", "determined", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 483
+  },
+  {
+    "Id": "f6b71343-5eaf-4477-aead-a4834995923f",
+    "Text": "(｡•ˇεˇ•｡)",
+    "Tags": ["wistful", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 484
+  },
+  {
+    "Id": "f417ff90-8e87-4e7e-a0cd-2e13f91ca5aa",
+    "Text": "(´-`).。oO",
+    "Tags": ["nostalgic", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 485
+  },
+  {
+    "Id": "a33c2595-fa22-4026-9d5f-792d14ef56b1",
+    "Text": "(ᗒᗣᗕ)՞",
+    "Tags": ["overwhelmed", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 486
+  },
+  {
+    "Id": "26eabd6d-6018-4d67-ba99-46f24f95fdb1",
+    "Text": "(×_×)⌒☆",
+    "Tags": ["overwhelmed", "dizzy", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 487
+  },
+  {
+    "Id": "25fcb2cd-8b6b-4252-b9c6-c50698cb1618",
+    "Text": "(ノಠ益ಠ)ノ",
+    "Tags": ["betrayed", "angry", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 488
+  },
+  {
+    "Id": "1bcf8dd9-de3b-4510-b3e6-8c8f1e66f6a9",
+    "Text": "(´皿`)",
+    "Tags": ["betrayed", "angry", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 489
+  },
+  {
+    "Id": "a8df0b11-f5bd-408f-b06e-209df6aa717f",
+    "Text": "(ಠ ‸ ಠ)",
+    "Tags": ["suspicious", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 490
+  },
+  {
+    "Id": "f5def6cd-e3f8-4c10-9e36-aa1d30e465fd",
+    "Text": "(¬_¬メ)",
+    "Tags": ["suspicious", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 491
+  },
+  {
+    "Id": "c58d88f4-2b36-4939-96c9-abd4985750b1",
+    "Text": "ᕦ(ò_ó)ᕤ",
+    "Tags": ["workout", "determined", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 492
+  },
+  {
+    "Id": "7f6bbf55-9050-4384-9a02-042b4e141b3b",
+    "Text": "(ノ°∀°)ノ⌒炎",
+    "Tags": ["workout", "excited", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 493
+  },
+  {
+    "Id": "336129cf-7b00-4b1e-aa93-b6c2217b1dc1",
+    "Text": "(￣^￣)",
+    "Tags": ["haughty", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 494
+  },
+  {
+    "Id": "b0e99cce-a0d8-4d8e-8c2a-29017513976c",
+    "Text": "( ˇ⊿ˇ )",
+    "Tags": ["haughty", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 495
+  },
+  {
+    "Id": "1d50bea7-61a7-4761-b6d7-27915a3ee858",
+    "Text": "(๑•ㅂ•)੭",
+    "Tags": ["clumsy", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 496
+  },
+  {
+    "Id": "82477f5b-101a-4786-b838-af93f3fb766e",
+    "Text": "(´∩｀。)",
+    "Tags": ["clumsy", "embarrassed", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 497
+  },
+  {
+    "Id": "9a42775d-492d-4ee5-af8c-cdb47efe7730",
+    "Text": "(¯ヘ¯;)",
+    "Tags": ["forgetful", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 498
+  },
+  {
+    "Id": "c573b837-a168-4dc0-84d3-cbe22e875346",
+    "Text": "(・o・;)",
+    "Tags": ["forgetful", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 499
+  },
+  {
+    "Id": "a4408d1f-1fa2-442a-933e-3a777fc24975",
+    "Text": "(-ε-;)",
+    "Tags": ["impatient", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 500
+  },
+  {
+    "Id": "14aa3a76-2880-47dc-b4e5-20602e1f5129",
+    "Text": "(＃-_-)",
+    "Tags": ["impatient", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 501
+  },
+  {
+    "Id": "9003917b-94a4-4cab-aea2-3eb6a53d56ae",
+    "Text": "(,,•ω•,,)9",
+    "Tags": ["bragging", "proud", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 502
+  },
+  {
+    "Id": "3e3c2101-6a08-433a-b88f-d4c8e24fc5ac",
+    "Text": "ᕕ( ˘ ³˘)ᕗ",
+    "Tags": ["bragging", "confident", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 503
+  },
+  {
+    "Id": "d8770773-c954-40c0-a63e-1a0ead729b37",
+    "Text": "(っ´ω`c)っ",
+    "Tags": ["comforting", "hug", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 504
+  },
+  {
+    "Id": "6d1cf707-58c7-47a6-bd58-f9a25a5c4211",
+    "Text": "(づ￣ ³￣)づ੭",
+    "Tags": ["comforting", "hug", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 505
+  },
+  {
+    "Id": "225113ff-ffb3-4fae-8ab2-d0f7280a758d",
+    "Text": "ψ(¬ᴗ¬)ψ",
+    "Tags": ["scheming", "mischievous", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 506
+  },
+  {
+    "Id": "a9ea3fed-d16a-466e-b92a-786b6ec6c0ce",
+    "Text": "(¬ω¬)σ",
+    "Tags": ["scheming", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 507
+  },
+  {
+    "Id": "a3f33fc2-0395-423c-af0d-35ed9f708ff2",
+    "Text": "(♡ω♡)",
+    "Tags": ["lovestruck", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 508
+  },
+  {
+    "Id": "402666d7-96a2-42da-92c3-97190b87e600",
+    "Text": "( ˘ ³˘)~♡",
+    "Tags": ["lovestruck", "kiss", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 509
+  },
+  {
+    "Id": "ac66d2ad-73cb-460b-8d80-95626a44b195",
+    "Text": "(×皿×)",
+    "Tags": ["grossed out", "disgusted", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 510
+  },
+  {
+    "Id": "f420865e-d25f-4019-aa07-dd278d730e8a",
+    "Text": "(´ж`;)",
+    "Tags": ["grossed out", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 511
+  },
+  {
+    "Id": "8b978b4f-c0ae-4207-bc58-fd08188c6181",
+    "Text": "(ll゚д゚)",
+    "Tags": ["frozen", "scared", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 512
+  },
+  {
+    "Id": "fed2ffb8-b4c8-47f9-a011-785bc90270eb",
+    "Text": "(;ﾟ;Д;ﾟ;)",
+    "Tags": ["frozen", "scared", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 513
+  },
+  {
+    "Id": "e0adc30e-1677-4a1f-b683-fd5ac7b41429",
+    "Text": "(´д`;)",
+    "Tags": ["melting", "hot", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 514
+  },
+  {
+    "Id": "ff0ec135-d256-41ef-a9cd-b9121ce1e863",
+    "Text": "(=;ェ;=)",
+    "Tags": ["melting", "exhausted", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 515
+  },
+  {
+    "Id": "cb38fbca-f371-4d9d-a379-943ae6a5b82c",
+    "Text": "(@_@)",
+    "Tags": ["dizzy", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 516
+  },
+  {
+    "Id": "4848c464-8ad2-450d-be28-63260fe5e36b",
+    "Text": "ヽ(°.°)ノ",
+    "Tags": ["dizzy", "confused", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 517
+  },
+  {
+    "Id": "0f1fc358-9661-4e2f-b776-bef6e8821035",
+    "Text": "( -_・)",
+    "Tags": ["poker face", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 518
+  },
+  {
+    "Id": "e03ec178-67b5-4b1c-a195-51bee19e6bd3",
+    "Text": "(๑-﹏-๑)",
+    "Tags": ["poker face", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 519
+  },
+  {
+    "Id": "92dbec1d-49d0-44f3-a22d-60f4470e4a3e",
+    "Text": "(ﾉ;ﾟдﾟ)ノ",
+    "Tags": ["nervous", "sweating", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 520
+  },
+  {
+    "Id": "2275a4ab-6ff4-4d66-ab71-d2508ab9227a",
+    "Text": "(^_^;)",
+    "Tags": ["nervous", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 521
+  },
+  {
+    "Id": "a626d407-f5cb-42af-89b3-8ef0a596b543",
+    "Text": "ヽ(`Д´)/",
+    "Tags": ["roar", "angry", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 522
+  },
+  {
+    "Id": "907b92d0-d46d-4fdb-957c-2b298e0f9c92",
+    "Text": "(҂`▽´)੭",
+    "Tags": ["roar", "excited", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 523
+  },
+  {
+    "Id": "434eb7dc-9339-47bd-928e-e8aed0fba01a",
+    "Text": "(´;︵;`)",
+    "Tags": ["whimpering", "sad", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 524
+  },
+  {
+    "Id": "9a932e96-e651-4796-b4fa-d6b801ec9ebc",
+    "Text": "(๐°﹏°๐)",
+    "Tags": ["whimpering", "scared", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 525
+  },
+  {
+    "Id": "54dd916a-0c0f-4bd4-b449-29e0c5d6abbf",
+    "Text": "(´,,•ω•,,)ﾌﾌ",
+    "Tags": ["chuckling", "happy", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 526
+  },
+  {
+    "Id": "0f129716-6c52-4928-bcda-de6e14868e46",
+    "Text": "(๑ˊ͈ ॢꇴ ˋ͈)ॢ",
+    "Tags": ["chuckling", "cute", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 527
+  },
+  {
+    "Id": "4d8764ee-34e4-4787-9f24-e0c0e68e9e4c",
+    "Text": "( ⊙ ω ⊙ )",
+    "Tags": ["innocent", "surprised", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 528
+  },
+  {
+    "Id": "dac1dfdf-ef1d-4c4e-bf74-084c28f0314d",
+    "Text": "(o･ω･o)",
+    "Tags": ["innocent", "cute", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 529
+  },
+  {
+    "Id": "c1c0135e-4661-420a-8c23-761ab5127328",
+    "Text": "(๑⚈᷀‸⚈᷀๑)",
+    "Tags": ["side-glancing", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 530
+  },
+  {
+    "Id": "ffd6825d-73d5-4f83-81d8-b646d8346d7f",
+    "Text": "(－‸ლ)",
+    "Tags": ["facepalm", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 531
+  },
+  {
+    "Id": "4e0d9caf-3706-4e27-a00a-978c111fbf90",
+    "Text": "∑(-Ω-；)",
+    "Tags": ["facepalm", "shocked", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 532
+  },
+  {
+    "Id": "2e25b9ec-b89d-439f-a380-5d1aaf82424a",
+    "Text": "( ゚ ゚)",
+    "Tags": ["blank stare", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 533
+  },
+  {
+    "Id": "790709c5-98b4-457d-b92e-1abde2b033d2",
+    "Text": "(¯ _ ¯)",
+    "Tags": ["blank stare", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 534
+  },
+  {
+    "Id": "92580e51-9d25-47b4-9cd6-f21de97d446e",
+    "Text": "(・∀・)？",
+    "Tags": ["confused", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 535
+  },
+  {
+    "Id": "7b61e0ed-6e40-44fd-b943-006b0a76dda0",
+    "Text": "(¿ ³¿)",
+    "Tags": ["confused", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 536
+  },
+  {
+    "Id": "fbbd5137-9773-4cde-90a3-403b7a89fea2",
+    "Text": "\\(≧▽≦)/♪♫",
+    "Tags": ["party", "excited", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 537
+  },
+  {
+    "Id": "7acc930e-9ec5-4290-a8a5-aa31a5460dcb",
+    "Text": "\\(★‿★)/",
+    "Tags": ["party", "excited", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 538
+  },
+  {
+    "Id": "a490ae2e-87d1-4b1c-80c8-5a47dc9d7487",
+    "Text": "(´₋`)",
+    "Tags": ["sulking", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 539
+  },
+  {
+    "Id": "80ddf225-1e89-4270-bd3f-03c27a53fdf5",
+    "Text": "( 。-_-。)",
+    "Tags": ["sulking", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 540
+  },
+  {
+    "Id": "8e1b80e2-f60f-4616-a2c3-a05a6bea4d4f",
+    "Text": "(๑ᵕ⌓ᵕ̤)",
+    "Tags": ["timid", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 541
+  },
+  {
+    "Id": "860ad380-17c6-412d-9db9-d4c8cc3cea5c",
+    "Text": "(,,ﾟДﾟ)",
+    "Tags": ["timid", "scared", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 542
+  },
+  {
+    "Id": "2becbd36-fc2b-4072-8356-f917155cd45a",
+    "Text": "(๑•̀﹏•́๑)9",
+    "Tags": ["brave", "determined", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 543
+  },
+  {
+    "Id": "de501e45-9d7a-4e78-ba77-8b09fb775dfd",
+    "Text": "(๑˃̵ᗜ˂̵)و",
+    "Tags": ["brave", "confident", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 544
+  },
+  {
+    "Id": "9e59029b-4797-4d5a-a1be-2308f0baff93",
+    "Text": "(๑˃́ ᵕ ˂̀ )ﻭ",
+    "Tags": ["sneaky", "playful", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 545
+  },
+  {
+    "Id": "8090599b-9e15-4a9b-8be6-91f285c6093c",
+    "Text": "(ﾉ｀・ω・)ノ",
+    "Tags": ["sneaky", "playful", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 546
+  },
+  {
+    "Id": "609b8ea5-3c39-46ce-a096-d0730557ae95",
+    "Text": "Ｏ(≧∇≦)Ｏ",
+    "Tags": ["excited", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 547
+  },
+  {
+    "Id": "1f18fe2f-5123-41e3-a036-e4be68c54510",
+    "Text": "(⁃ ᴗ ⁃ )",
+    "Tags": ["cold stare", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 548
+  },
+  {
+    "Id": "2dd0dbb5-6eb5-4db2-9afe-3983c6850edc",
+    "Text": "( ˙▽˙)ノ",
+    "Tags": ["greeting", "cheerful", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 549
+  },
+  {
+    "Id": "184febef-2521-4302-ac67-fe477e7afa0d",
+    "Text": "(¬‿¬)ノ゙パチパチ",
+    "Tags": ["sarcastic", "applause", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 550
+  },
+  {
+    "Id": "8582ed10-89cf-4073-a20e-570495a5f5e0",
+    "Text": "(ﾉ*≧ω≦)ﾉ",
+    "Tags": ["tears of joy", "happy", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 551
+  },
+  {
+    "Id": "96103e5a-5855-4239-b32c-424aad78e34e",
+    "Text": "(ᵕ人ᵕ)♡",
+    "Tags": ["grateful", "happy", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 552
+  },
+  {
+    "Id": "c0670d94-be4c-4757-9f85-ccee0ebb418e",
+    "Text": "(．．;)",
+    "Tags": ["speechless", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 553
+  },
+  {
+    "Id": "a0df7e34-978b-4606-b48d-165143766170",
+    "Text": "(๑˘ω˘)ノ",
+    "Tags": ["pouty", "cute", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 554
+  },
+  {
+    "Id": "d11747ef-6ca5-488c-a2d3-5d7fcd2d670f",
+    "Text": "(ㅇᴥㅇ)",
+    "Tags": ["fox", "cute", "animal", "unicode"],
+    "IsFavorite": false,
+    "SortOrder": 555
   }
 ]

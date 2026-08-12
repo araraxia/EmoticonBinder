@@ -8,6 +8,9 @@ public class EmoticonSearchTests
     private static Emoticon Make(string text, params string[] tags) =>
         new() { Text = text, Tags = tags.ToList() };
 
+    private static Emoticon Make(string text, int sortOrder, bool isFavorite) =>
+        new() { Text = text, SortOrder = sortOrder, IsFavorite = isFavorite };
+
     [Fact]
     public void FilterByTags_RequiresAllGivenTags()
     {
@@ -50,5 +53,31 @@ public class EmoticonSearchTests
         var tags = EmoticonSearch.DistinctTags(source);
 
         Assert.Equal(new[] { "Shrug", "Unicode" }, tags);
+    }
+
+    [Fact]
+    public void OrderForPicker_Unfiltered_PinsFavoritesFirst()
+    {
+        var second = Make("second", sortOrder: 1, isFavorite: false);
+        var favorite = Make("favorite", sortOrder: 2, isFavorite: true);
+        var first = Make("first", sortOrder: 0, isFavorite: false);
+        var source = new[] { second, favorite, first };
+
+        var ordered = EmoticonSearch.OrderForPicker(source, anyFilterActive: false).ToList();
+
+        Assert.Equal(new[] { favorite, first, second }, ordered);
+    }
+
+    [Fact]
+    public void OrderForPicker_Filtered_IgnoresFavoriteStatus()
+    {
+        var second = Make("second", sortOrder: 1, isFavorite: false);
+        var favorite = Make("favorite", sortOrder: 2, isFavorite: true);
+        var first = Make("first", sortOrder: 0, isFavorite: false);
+        var source = new[] { second, favorite, first };
+
+        var ordered = EmoticonSearch.OrderForPicker(source, anyFilterActive: true).ToList();
+
+        Assert.Equal(new[] { first, second, favorite }, ordered);
     }
 }
